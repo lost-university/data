@@ -1,0 +1,1506 @@
+[
+  {
+    "id": "E-BA",
+    "required_ects": 12,
+    "name": "Bachelor-Arbeit Elektrotechnik",
+    "modules": [
+      {
+        "id": "BAE",
+        "name": "Bachelor-Arbeit Elektrotechnik",
+        "url": "allModules/24003_M_BAE.json"
+      }
+    ]
+  },
+  {
+    "id": "E-a",
+    "required_ects": 32,
+    "name": "Aufbau Elektrotechnik",
+    "modules": [
+      {
+        "id": "AnME",
+        "name": "Analog Microelectronics",
+        "url": "allModules/56474_M_AnME.json"
+      },
+      {
+        "id": "DL",
+        "name": "Deep Learning",
+        "url": "allModules/31834_M_DL.json"
+      },
+      {
+        "id": "DigME",
+        "name": "Digital Microelectronics",
+        "url": "allModules/40697_M_DigME.json"
+      },
+      {
+        "id": "DigSig1",
+        "name": "Digital Signal Processing 1",
+        "url": "allModules/21891_M_DigSig1.json"
+      },
+      {
+        "id": "DigSig1Engl",
+        "name": "Digital Signal Processing 1",
+        "url": "allModules/28177_M_DigSig1Engl.json"
+      },
+      {
+        "id": "DigSig2",
+        "name": "Digital Signal Processing 2",
+        "url": "allModules/21897_M_DigSig2.json"
+      },
+      {
+        "id": "DigSig2Engl",
+        "name": "Digital Signal Processing 2",
+        "url": "allModules/28167_M_DigSig2Engl.json"
+      },
+      {
+        "id": "ElMag",
+        "name": "Angewandter Elektromagnetismus: Felder und Wellen",
+        "url": "allModules/23539_M_ElMag.json"
+      },
+      {
+        "id": "EmbSW1",
+        "name": "Embedded Software Engineering 1",
+        "url": "allModules/28358_M_EmbSW1.json"
+      },
+      {
+        "id": "EmbSW2",
+        "name": "Embedded Software Engineering 2",
+        "url": "allModules/28362_M_EmbSW2.json"
+      },
+      {
+        "id": "EmbSys1",
+        "name": "Embedded Systems 1",
+        "url": "allModules/22062_M_EmbSys1.json"
+      },
+      {
+        "id": "EmbSys2",
+        "name": "Embedded Systems 2",
+        "url": "allModules/22068_M_EmbSys2.json"
+      },
+      {
+        "id": "EnSys",
+        "name": "Energiesysteme",
+        "url": "allModules/22073_M_EnSys.json"
+      },
+      {
+        "id": "IPCV1",
+        "name": "Image Processing and Computer Vision 1",
+        "url": "allModules/36264_M_IPCV1.json"
+      },
+      {
+        "id": "IPCV2",
+        "name": "Image Processing and Computer Vision 2",
+        "url": "allModules/36269_M_IPCV2.json"
+      },
+      {
+        "id": "LeistEl",
+        "name": "Leistungselektronik",
+        "url": "allModules/30058_M_LeistEl.json"
+      },
+      {
+        "id": "ML",
+        "name": "Statistical Machine Learning",
+        "url": "allModules/31838_M_ML.json"
+      },
+      {
+        "id": "RegT3",
+        "name": "Regelungstechnik 3",
+        "url": "allModules/22107_M_RegT3.json"
+      },
+      {
+        "id": "RegT4",
+        "name": "Regelungstechnik 4",
+        "url": "allModules/22113_M_RegT4.json"
+      },
+      {
+        "id": "SAE",
+        "name": "Studienarbeit Elektrotechnik",
+        "url": "allModules/24006_M_SAE.json"
+      },
+      {
+        "id": "Sens1",
+        "name": "Sensorik 1",
+        "url": "allModules/25913_M_Sens1.json"
+      },
+      {
+        "id": "Sens2",
+        "name": "Sensorik 2",
+        "url": "allModules/25921_M_Sens2.json"
+      },
+      {
+        "id": "WsComm1Engl",
+        "name": "Wireless Communications 1",
+        "url": "allModules/28183_M_WsComm1Engl.json"
+      },
+      {
+        "id": "WsComm2Engl",
+        "name": "Wireless Communications 2",
+        "url": "allModules/28187_M_WsComm2Engl.json"
+      }
+    ]
+  },
+  {
+    "id": "E-et",
+    "required_ects": 148,
+    "name": "Technik",
+    "modules": [
+      {
+        "id": "AT",
+        "name": "Antriebstechnik",
+        "url": "allModules/57612_M_AT.json"
+      },
+      {
+        "id": "AmFunk1",
+        "name": "Amateurfunk-Praktikum 1",
+        "url": "allModules/32583_M_AmFunk1.json"
+      },
+      {
+        "id": "AmFunk2",
+        "name": "Amateurfunk-Praktikum 2",
+        "url": "allModules/32587_M_AmFunk2.json"
+      },
+      {
+        "id": "An1aE",
+        "name": "Analysis 1a für Elektrotechnik",
+        "url": "allModules/25634_M_An1aE.json"
+      },
+      {
+        "id": "An1bE",
+        "name": "Analysis 1b für Elektrotechnik",
+        "url": "allModules/25648_M_An1bE.json"
+      },
+      {
+        "id": "An2aE",
+        "name": "Analysis 2a für Elektrotechnik",
+        "url": "allModules/25652_M_An2aE.json"
+      },
+      {
+        "id": "An2bE",
+        "name": "Analysis 2b für Elektrotechnik",
+        "url": "allModules/25657_M_An2bE.json"
+      },
+      {
+        "id": "AnME",
+        "name": "Analog Microelectronics",
+        "url": "allModules/56474_M_AnME.json"
+      },
+      {
+        "id": "AutoMI",
+        "name": "Automation",
+        "url": "allModules/44314_M_AutoMI.json"
+      },
+      {
+        "id": "CN1",
+        "name": "Computernetze 1",
+        "url": "allModules/39084_M_CN1.json"
+      },
+      {
+        "id": "CN2",
+        "name": "Computernetze 2",
+        "url": "allModules/23311_M_CN2.json"
+      },
+      {
+        "id": "ComEng1",
+        "name": "Computer Engineering 1",
+        "url": "allModules/25232_M_ComEng1.json"
+      },
+      {
+        "id": "ComEng2",
+        "name": "Computer Engineering 2",
+        "url": "allModules/23345_M_ComEng2.json"
+      },
+      {
+        "id": "CySec",
+        "name": "Cyber Security Foundations",
+        "url": "allModules/36478_M_CySec.json"
+      },
+      {
+        "id": "DL",
+        "name": "Deep Learning",
+        "url": "allModules/31834_M_DL.json"
+      },
+      {
+        "id": "DSy",
+        "name": "Distributed Systems",
+        "url": "allModules/39054_M_DSy.json"
+      },
+      {
+        "id": "DatAna",
+        "name": "Data Analytics",
+        "url": "allModules/36034_M_DatAna.json"
+      },
+      {
+        "id": "Dbs1",
+        "name": "Datenbanksysteme 1",
+        "url": "allModules/39093_M_Dbs1.json"
+      },
+      {
+        "id": "DigDes",
+        "name": "Digital Design",
+        "url": "allModules/40680_M_DigDes.json"
+      },
+      {
+        "id": "DigME",
+        "name": "Digital Microelectronics",
+        "url": "allModules/40697_M_DigME.json"
+      },
+      {
+        "id": "DigSig1",
+        "name": "Digital Signal Processing 1",
+        "url": "allModules/21891_M_DigSig1.json"
+      },
+      {
+        "id": "DigSig1Engl",
+        "name": "Digital Signal Processing 1",
+        "url": "allModules/28177_M_DigSig1Engl.json"
+      },
+      {
+        "id": "DigSig2",
+        "name": "Digital Signal Processing 2",
+        "url": "allModules/21897_M_DigSig2.json"
+      },
+      {
+        "id": "DigSig2Engl",
+        "name": "Digital Signal Processing 2",
+        "url": "allModules/28167_M_DigSig2Engl.json"
+      },
+      {
+        "id": "DigT",
+        "name": "Digitaltechnik",
+        "url": "allModules/40874_M_DigT.json"
+      },
+      {
+        "id": "ELT1",
+        "name": "Elektrotechnik 1",
+        "url": "allModules/25998_M_ELT1.json"
+      },
+      {
+        "id": "ELT2",
+        "name": "Elektrotechnik 2",
+        "url": "allModules/26002_M_ELT2.json"
+      },
+      {
+        "id": "ELT3",
+        "name": "Elektrotechnik 3",
+        "url": "allModules/26006_M_ELT3.json"
+      },
+      {
+        "id": "ELT4",
+        "name": "Elektrotechnik 4",
+        "url": "allModules/26011_M_ELT4.json"
+      },
+      {
+        "id": "EP1",
+        "name": "Elektro-Praktikum 1",
+        "url": "allModules/11180_M_EP1.json"
+      },
+      {
+        "id": "EP2",
+        "name": "Elektro-Praktikum 2",
+        "url": "allModules/11183_M_EP2.json"
+      },
+      {
+        "id": "ElChem",
+        "name": "Elektrochemie",
+        "url": "allModules/28744_M_ElChem.json"
+      },
+      {
+        "id": "ElMag",
+        "name": "Angewandter Elektromagnetismus: Felder und Wellen",
+        "url": "allModules/23539_M_ElMag.json"
+      },
+      {
+        "id": "ElMasch",
+        "name": "Elektrische Maschinen (E)",
+        "url": "allModules/11125_M_ElMasch.json"
+      },
+      {
+        "id": "ElSolT",
+        "name": "Electrical Solar Technology",
+        "url": "allModules/45627_M_ElSolT.json"
+      },
+      {
+        "id": "Elo1",
+        "name": "Elektronik 1",
+        "url": "allModules/11201_M_Elo1.json"
+      },
+      {
+        "id": "Elo2",
+        "name": "Elektronik 2",
+        "url": "allModules/11202_M_Elo2.json"
+      },
+      {
+        "id": "EmbMec",
+        "name": "Embedded Mechatronics",
+        "url": "allModules/44331_M_EmbMec.json"
+      },
+      {
+        "id": "EmbSW1",
+        "name": "Embedded Software Engineering 1",
+        "url": "allModules/28358_M_EmbSW1.json"
+      },
+      {
+        "id": "EmbSW2",
+        "name": "Embedded Software Engineering 2",
+        "url": "allModules/28362_M_EmbSW2.json"
+      },
+      {
+        "id": "EmbSys1",
+        "name": "Embedded Systems 1",
+        "url": "allModules/22062_M_EmbSys1.json"
+      },
+      {
+        "id": "EmbSys2",
+        "name": "Embedded Systems 2",
+        "url": "allModules/22068_M_EmbSys2.json"
+      },
+      {
+        "id": "EnSys",
+        "name": "Energiesysteme",
+        "url": "allModules/22073_M_EnSys.json"
+      },
+      {
+        "id": "FuVar",
+        "name": "Funktionen mehrerer Variablen",
+        "url": "allModules/10942_M_FuVar.json"
+      },
+      {
+        "id": "GZET",
+        "name": "Grundzüge Energietechnik",
+        "url": "allModules/60948_M_GZET.json"
+      },
+      {
+        "id": "GZEU",
+        "name": "Grundzüge EEU (M-I)",
+        "url": "allModules/43912_M_GZEU.json"
+      },
+      {
+        "id": "HlPhys",
+        "name": "Halbleiterphysik",
+        "url": "allModules/28739_M_HlPhys.json"
+      },
+      {
+        "id": "IPCV1",
+        "name": "Image Processing and Computer Vision 1",
+        "url": "allModules/36264_M_IPCV1.json"
+      },
+      {
+        "id": "IPCV2",
+        "name": "Image Processing and Computer Vision 2",
+        "url": "allModules/36269_M_IPCV2.json"
+      },
+      {
+        "id": "IndMtronik",
+        "name": "Industrielle Mechatronik",
+        "url": "allModules/44614_M_IndMtronik.json"
+      },
+      {
+        "id": "IndRob",
+        "name": "Industrielle Robotik",
+        "url": "allModules/44609_M_IndRob.json"
+      },
+      {
+        "id": "IntTra",
+        "name": "Integraltransformationen",
+        "url": "allModules/61226_M_IntTra.json"
+      },
+      {
+        "id": "JavaC",
+        "name": "Java für C++ Programmierer",
+        "url": "allModules/26335_M_JavaC.json"
+      },
+      {
+        "id": "KomFou1",
+        "name": "Komplexe Zahlen und Fourierreihen",
+        "url": "allModules/15546_M_KomFou1.json"
+      },
+      {
+        "id": "LeistEl",
+        "name": "Leistungselektronik",
+        "url": "allModules/30058_M_LeistEl.json"
+      },
+      {
+        "id": "LinAlg",
+        "name": "Lineare Algebra: Einführung",
+        "url": "allModules/10937_M_LinAlg.json"
+      },
+      {
+        "id": "ML",
+        "name": "Statistical Machine Learning",
+        "url": "allModules/31838_M_ML.json"
+      },
+      {
+        "id": "MathFML",
+        "name": "Mathematical Foundations for Machine Learning",
+        "url": "allModules/31614_M_MathFML.json"
+      },
+      {
+        "id": "MathSem1",
+        "name": "Mathematisch naturwissenschaftliches Seminar 1",
+        "url": "allModules/65938_M_MathSem1.json"
+      },
+      {
+        "id": "MathSem2",
+        "name": "Mathematisch naturwissenschaftliches Seminar 2",
+        "url": "allModules/65941_M_MathSem2.json"
+      },
+      {
+        "id": "Mtronik1",
+        "name": "Mechatronik 1",
+        "url": "allModules/20897_M_Mtronik1.json"
+      },
+      {
+        "id": "NIoSec",
+        "name": "Network and IoT Security",
+        "url": "allModules/42231_M_NIoSec.json"
+      },
+      {
+        "id": "NaT1",
+        "name": "Nachrichtentechnik 1",
+        "url": "allModules/11174_M_NaT1.json"
+      },
+      {
+        "id": "NaT2",
+        "name": "Nachrichtentechnik 2",
+        "url": "allModules/15738_M_NaT2.json"
+      },
+      {
+        "id": "PF",
+        "name": "Patterns und Frameworks",
+        "url": "allModules/39045_M_PF.json"
+      },
+      {
+        "id": "ParProg",
+        "name": "Parallele Programmierung",
+        "url": "allModules/41462_M_ParProg.json"
+      },
+      {
+        "id": "Ph1Mech",
+        "name": "Physik 1 - Mechanik",
+        "url": "allModules/45143_M_Ph1Mech.json"
+      },
+      {
+        "id": "Ph2HAT",
+        "name": "Physik 2 - Hydro-, Aero- und Thermodynamik",
+        "url": "allModules/22021_M_Ph2HAT.json"
+      },
+      {
+        "id": "Ph3SWO",
+        "name": "Physik 3 - Schwingungen und Wellen, Optik",
+        "url": "allModules/45153_M_Ph3SWO.json"
+      },
+      {
+        "id": "PhysPE",
+        "name": "Physikpraktikum (Elektrotechnik)",
+        "url": "allModules/30030_M_PhysPE.json"
+      },
+      {
+        "id": "PmQm",
+        "name": "Projekt- und Qualitätsmanagement",
+        "url": "allModules/28231_M_PmQm.json"
+      },
+      {
+        "id": "ProgC",
+        "name": "Programmieren in C",
+        "url": "allModules/28366_M_ProgC.json"
+      },
+      {
+        "id": "ProgCPP",
+        "name": "Programmieren in C++",
+        "url": "allModules/65452_M_ProgCPP.json"
+      },
+      {
+        "id": "Python",
+        "name": "Python",
+        "url": "allModules/41489_M_Python.json"
+      },
+      {
+        "id": "RegT1",
+        "name": "Regelungstechnik 1",
+        "url": "allModules/11192_M_RegT1.json"
+      },
+      {
+        "id": "RegT2",
+        "name": "Regelungstechnik 2",
+        "url": "allModules/11194_M_RegT2.json"
+      },
+      {
+        "id": "RegT3",
+        "name": "Regelungstechnik 3",
+        "url": "allModules/22107_M_RegT3.json"
+      },
+      {
+        "id": "RegT4",
+        "name": "Regelungstechnik 4",
+        "url": "allModules/22113_M_RegT4.json"
+      },
+      {
+        "id": "SAE",
+        "name": "Studienarbeit Elektrotechnik",
+        "url": "allModules/24006_M_SAE.json"
+      },
+      {
+        "id": "SOAD",
+        "name": "Software Architecture and Design",
+        "url": "allModules/65132_M_SOAD.json"
+      },
+      {
+        "id": "SW_Eng",
+        "name": "Software Engineering Fundamentals",
+        "url": "allModules/65118_M_SW_Eng.json"
+      },
+      {
+        "id": "SecSoW",
+        "name": "Secure Software",
+        "url": "allModules/40311_M_SecSoW.json"
+      },
+      {
+        "id": "Sens1",
+        "name": "Sensorik 1",
+        "url": "allModules/25913_M_Sens1.json"
+      },
+      {
+        "id": "Sens2",
+        "name": "Sensorik 2",
+        "url": "allModules/25921_M_Sens2.json"
+      },
+      {
+        "id": "SigSys1",
+        "name": "Signale und Systeme 1",
+        "url": "allModules/11176_M_SigSys1.json"
+      },
+      {
+        "id": "SigSys2",
+        "name": "Signale und Systeme 2",
+        "url": "allModules/15753_M_SigSys2.json"
+      },
+      {
+        "id": "UIP",
+        "name": "UI Patterns and Frameworks",
+        "url": "allModules/56946_M_UIP.json"
+      },
+      {
+        "id": "UX",
+        "name": "User Experience",
+        "url": "allModules/41106_M_UX.json"
+      },
+      {
+        "id": "WS_DST",
+        "name": "Wechsel- und Drehstromtechnik",
+        "url": "allModules/11122_M_WS_DST.json"
+      },
+      {
+        "id": "WrStat",
+        "name": "Wahrscheinlichkeitsrechnung und Statistik",
+        "url": "allModules/24489_M_WrStat.json"
+      },
+      {
+        "id": "WsComm1Engl",
+        "name": "Wireless Communications 1",
+        "url": "allModules/28183_M_WsComm1Engl.json"
+      },
+      {
+        "id": "WsComm2Engl",
+        "name": "Wireless Communications 2",
+        "url": "allModules/28187_M_WsComm2Engl.json"
+      },
+      {
+        "id": "WsoT",
+        "name": "Wireless and IoT",
+        "url": "allModules/40038_M_WsoT.json"
+      }
+    ]
+  },
+  {
+    "id": "E-g",
+    "required_ects": 64,
+    "name": "Grundlagen Elektrotechnik",
+    "modules": [
+      {
+        "id": "AmFunk1",
+        "name": "Amateurfunk-Praktikum 1",
+        "url": "allModules/32583_M_AmFunk1.json"
+      },
+      {
+        "id": "AmFunk2",
+        "name": "Amateurfunk-Praktikum 2",
+        "url": "allModules/32587_M_AmFunk2.json"
+      },
+      {
+        "id": "ComEng1",
+        "name": "Computer Engineering 1",
+        "url": "allModules/25232_M_ComEng1.json"
+      },
+      {
+        "id": "ComEng2",
+        "name": "Computer Engineering 2",
+        "url": "allModules/23345_M_ComEng2.json"
+      },
+      {
+        "id": "DigDes",
+        "name": "Digital Design",
+        "url": "allModules/40680_M_DigDes.json"
+      },
+      {
+        "id": "DigT",
+        "name": "Digitaltechnik",
+        "url": "allModules/40874_M_DigT.json"
+      },
+      {
+        "id": "ELT1",
+        "name": "Elektrotechnik 1",
+        "url": "allModules/25998_M_ELT1.json"
+      },
+      {
+        "id": "ELT2",
+        "name": "Elektrotechnik 2",
+        "url": "allModules/26002_M_ELT2.json"
+      },
+      {
+        "id": "ELT3",
+        "name": "Elektrotechnik 3",
+        "url": "allModules/26006_M_ELT3.json"
+      },
+      {
+        "id": "ELT4",
+        "name": "Elektrotechnik 4",
+        "url": "allModules/26011_M_ELT4.json"
+      },
+      {
+        "id": "EP1",
+        "name": "Elektro-Praktikum 1",
+        "url": "allModules/11180_M_EP1.json"
+      },
+      {
+        "id": "EP2",
+        "name": "Elektro-Praktikum 2",
+        "url": "allModules/11183_M_EP2.json"
+      },
+      {
+        "id": "ElMasch",
+        "name": "Elektrische Maschinen (E)",
+        "url": "allModules/11125_M_ElMasch.json"
+      },
+      {
+        "id": "Elo1",
+        "name": "Elektronik 1",
+        "url": "allModules/11201_M_Elo1.json"
+      },
+      {
+        "id": "Elo2",
+        "name": "Elektronik 2",
+        "url": "allModules/11202_M_Elo2.json"
+      },
+      {
+        "id": "JavaC",
+        "name": "Java für C++ Programmierer",
+        "url": "allModules/26335_M_JavaC.json"
+      },
+      {
+        "id": "NaT1",
+        "name": "Nachrichtentechnik 1",
+        "url": "allModules/11174_M_NaT1.json"
+      },
+      {
+        "id": "NaT2",
+        "name": "Nachrichtentechnik 2",
+        "url": "allModules/15738_M_NaT2.json"
+      },
+      {
+        "id": "PCBEMV",
+        "name": "PCB-Design und EMV",
+        "url": "allModules/64833_M_PCBEMV.json"
+      },
+      {
+        "id": "ProgC",
+        "name": "Programmieren in C",
+        "url": "allModules/28366_M_ProgC.json"
+      },
+      {
+        "id": "ProgCPP",
+        "name": "Programmieren in C++",
+        "url": "allModules/65452_M_ProgCPP.json"
+      },
+      {
+        "id": "Python",
+        "name": "Python",
+        "url": "allModules/41489_M_Python.json"
+      },
+      {
+        "id": "RegT1",
+        "name": "Regelungstechnik 1",
+        "url": "allModules/11192_M_RegT1.json"
+      },
+      {
+        "id": "RegT2",
+        "name": "Regelungstechnik 2",
+        "url": "allModules/11194_M_RegT2.json"
+      },
+      {
+        "id": "SOAD",
+        "name": "Software Architecture and Design",
+        "url": "allModules/65132_M_SOAD.json"
+      },
+      {
+        "id": "SW_Eng",
+        "name": "Software Engineering Fundamentals",
+        "url": "allModules/65118_M_SW_Eng.json"
+      },
+      {
+        "id": "SigSys1",
+        "name": "Signale und Systeme 1",
+        "url": "allModules/11176_M_SigSys1.json"
+      },
+      {
+        "id": "SigSys2",
+        "name": "Signale und Systeme 2",
+        "url": "allModules/15753_M_SigSys2.json"
+      },
+      {
+        "id": "WS_DST",
+        "name": "Wechsel- und Drehstromtechnik",
+        "url": "allModules/11122_M_WS_DST.json"
+      }
+    ]
+  },
+  {
+    "id": "E-m",
+    "required_ects": 30,
+    "name": "Mathematik",
+    "modules": [
+      {
+        "id": "An1aE",
+        "name": "Analysis 1a für Elektrotechnik",
+        "url": "allModules/25634_M_An1aE.json"
+      },
+      {
+        "id": "An1bE",
+        "name": "Analysis 1b für Elektrotechnik",
+        "url": "allModules/25648_M_An1bE.json"
+      },
+      {
+        "id": "An2aE",
+        "name": "Analysis 2a für Elektrotechnik",
+        "url": "allModules/25652_M_An2aE.json"
+      },
+      {
+        "id": "An2bE",
+        "name": "Analysis 2b für Elektrotechnik",
+        "url": "allModules/25657_M_An2bE.json"
+      },
+      {
+        "id": "FuVar",
+        "name": "Funktionen mehrerer Variablen",
+        "url": "allModules/10942_M_FuVar.json"
+      },
+      {
+        "id": "IntTra",
+        "name": "Integraltransformationen",
+        "url": "allModules/61226_M_IntTra.json"
+      },
+      {
+        "id": "KomFou1",
+        "name": "Komplexe Zahlen und Fourierreihen",
+        "url": "allModules/15546_M_KomFou1.json"
+      },
+      {
+        "id": "LinAlg",
+        "name": "Lineare Algebra: Einführung",
+        "url": "allModules/10937_M_LinAlg.json"
+      },
+      {
+        "id": "MathFML",
+        "name": "Mathematical Foundations for Machine Learning",
+        "url": "allModules/31614_M_MathFML.json"
+      },
+      {
+        "id": "WrStat",
+        "name": "Wahrscheinlichkeitsrechnung und Statistik",
+        "url": "allModules/24489_M_WrStat.json"
+      }
+    ]
+  },
+  {
+    "id": "E-n",
+    "required_ects": 14,
+    "name": "Naturwissenschaften",
+    "modules": [
+      {
+        "id": "ElChem",
+        "name": "Elektrochemie",
+        "url": "allModules/28744_M_ElChem.json"
+      },
+      {
+        "id": "HlPhys",
+        "name": "Halbleiterphysik",
+        "url": "allModules/28739_M_HlPhys.json"
+      },
+      {
+        "id": "Ph1Mech",
+        "name": "Physik 1 - Mechanik",
+        "url": "allModules/45143_M_Ph1Mech.json"
+      },
+      {
+        "id": "Ph2HAT",
+        "name": "Physik 2 - Hydro-, Aero- und Thermodynamik",
+        "url": "allModules/22021_M_Ph2HAT.json"
+      },
+      {
+        "id": "Ph3SWO",
+        "name": "Physik 3 - Schwingungen und Wellen, Optik",
+        "url": "allModules/45153_M_Ph3SWO.json"
+      },
+      {
+        "id": "PhysPE",
+        "name": "Physikpraktikum (Elektrotechnik)",
+        "url": "allModules/30030_M_PhysPE.json"
+      }
+    ]
+  },
+  {
+    "id": "IKTS",
+    "required_ects": 3,
+    "name": "Interdisziplinäres Kontextstudium (IKTS)",
+    "modules": [
+      {
+        "id": "IKAA",
+        "name": "Applied AI SG",
+        "url": "allModules/57381_M_IKAA.json"
+      },
+      {
+        "id": "IKAAp",
+        "name": "Applied AI SG (Projektarbeit)",
+        "url": "allModules/57378_M_IKAA_p.json"
+      },
+      {
+        "id": "IKAG",
+        "name": "Alternde Gesellschaften",
+        "url": "allModules/65371_M_IKAG.json"
+      },
+      {
+        "id": "IKAK",
+        "name": "Gesundes Altern mit Hilfe von künstlicher Intelligenz SG",
+        "url": "allModules/57384_M_IKAK.json"
+      },
+      {
+        "id": "IKAKp",
+        "name": "Gesundes Altern mit Hilfe von künstlicher Intelligenz SG (Projektarbeit)",
+        "url": "allModules/57387_M_IKAK_p.json"
+      },
+      {
+        "id": "IKBF",
+        "name": "Selbststeuerung im Beruf",
+        "url": "allModules/56707_M_IKBF.json"
+      },
+      {
+        "id": "IKBH",
+        "name": "Behavioral Design",
+        "url": "allModules/56919_M_IKBH.json"
+      },
+      {
+        "id": "IKBW",
+        "name": "Blickwechsel",
+        "url": "allModules/44040_M_IKBW.json"
+      },
+      {
+        "id": "IKCC",
+        "name": "Co-Creation und Inclusive Design Methoden",
+        "url": "allModules/56710_M_IKCC.json"
+      },
+      {
+        "id": "IKCCp",
+        "name": "Co-Creation und Inclusive Design Methoden (Projektarbeit)",
+        "url": "allModules/56713_M_IKCC_p.json"
+      },
+      {
+        "id": "IKCG",
+        "name": "Corporate Governance and Sustainability",
+        "url": "allModules/56716_M_IKCG.json"
+      },
+      {
+        "id": "IKDH",
+        "name": "Lernlabor «Digitalisieren Hands-on»",
+        "url": "allModules/44235_M_IKDH.json"
+      },
+      {
+        "id": "IKDHp",
+        "name": "Lernlabor «Digitalisieren Hands-on» (Projektarbeit)",
+        "url": "allModules/44232_M_IKDH_p.json"
+      },
+      {
+        "id": "IKDK",
+        "name": "Demokratie im Zeitalter von KI",
+        "url": "allModules/44043_M_IKDK.json"
+      },
+      {
+        "id": "IKDKp",
+        "name": "Demokratie im Zeitalter von KI (Projektarbeit)",
+        "url": "allModules/44046_M_IKDK_p.json"
+      },
+      {
+        "id": "IKDL",
+        "name": "Digitalisieren mit Low Code: Einen AI Chatbot selber bauen",
+        "url": "allModules/61146_M_IKDL.json"
+      },
+      {
+        "id": "IKDLp",
+        "name": "Digitalisieren mit Low Code: Einen AI Chatbot selber bauen (Projektarbeit)",
+        "url": "allModules/64989_M_IKDL_p.json"
+      },
+      {
+        "id": "IKDM_A",
+        "name": "Dream Team - Mentoringprogramm für die nächste Generation Teil A",
+        "url": "allModules/44241_M_IKDM_A.json"
+      },
+      {
+        "id": "IKDM_B",
+        "name": "Dream Team - Mentoringprogramm für die nächste Generation Teil B",
+        "url": "allModules/44244_M_IKDM_B.json"
+      },
+      {
+        "id": "IKEI",
+        "name": "Einsamkeit erforschen - wirtschaftliche, gesellschaftliche und private Dimensionen",
+        "url": "allModules/56720_M_IKEI.json"
+      },
+      {
+        "id": "IKEIp",
+        "name": "Einsamkeit erforschen - wirtschaftliche, gesellschaftliche und private Dimensionen (Projektarbeit)",
+        "url": "allModules/56731_M_IKEI_p.json"
+      },
+      {
+        "id": "IKEK",
+        "name": "Ethik & KI",
+        "url": "allModules/44049_M_IKEK.json"
+      },
+      {
+        "id": "IKEKp",
+        "name": "Ethik & KI (Projektarbeit)",
+        "url": "allModules/44052_M_IKEK_p.json"
+      },
+      {
+        "id": "IKFD",
+        "name": "Applied Frugal Design: Einfach gestalten, gesund leben",
+        "url": "allModules/56734_M_IKFD.json"
+      },
+      {
+        "id": "IKFDp",
+        "name": "Applied Frugal Design: Einfach gestalten, gesund leben (Projektarbeit)",
+        "url": "allModules/56737_M_IKFD_p.json"
+      },
+      {
+        "id": "IKFL",
+        "name": "Future Life Design: Successfully shaping your own life path",
+        "url": "allModules/56740_M_IKFL.json"
+      },
+      {
+        "id": "IKFLp",
+        "name": "Future Life Design: Successfully shaping your own life path (Projektarbeit)",
+        "url": "allModules/56743_M_IKFL_p.json"
+      },
+      {
+        "id": "IKGA",
+        "name": "Generative AI in der Planung",
+        "url": "allModules/64992_M_IKGA.json"
+      },
+      {
+        "id": "IKGAp",
+        "name": "Generative AI in der Planung (Projektarbeit)",
+        "url": "allModules/44214_M_IKGA_p.json"
+      },
+      {
+        "id": "IKGD",
+        "name": "Geheimnisse der Datensicherheit: Die CIA-Trias in der Praxis",
+        "url": "allModules/64956_M_IKGD.json"
+      },
+      {
+        "id": "IKGE",
+        "name": "Klimagerechte Stadt- und Gemeindeentwicklung",
+        "url": "allModules/44088_M_IKGE.json"
+      },
+      {
+        "id": "IKGEp",
+        "name": "Klimagerechte Stadt- und Gemeindeentwicklung (Projektarbeit)",
+        "url": "allModules/44091_M_IKGE_p.json"
+      },
+      {
+        "id": "IKGL",
+        "name": "Gesund leben und Langlebigkeit",
+        "url": "allModules/44061_M_IKGL.json"
+      },
+      {
+        "id": "IKGS",
+        "name": "Knowhow und Technologien für nachhaltige Entwicklung im globalen Süden",
+        "url": "allModules/65046_M_IKGS.json"
+      },
+      {
+        "id": "IKGSp",
+        "name": "Knowhow und Technologien für nachhaltige Entwicklung im globalen Süden (Projektarbeit)",
+        "url": "allModules/65180_M_IKGS_p.json"
+      },
+      {
+        "id": "IKIE",
+        "name": "Interdisziplinär entwickeln - gerüstet für die technikbasierte Arbeitswelt",
+        "url": "allModules/44079_M_IKIE.json"
+      },
+      {
+        "id": "IKII",
+        "name": "Ideen Inkubator Klimawende",
+        "url": "allModules/44073_M_IKII.json"
+      },
+      {
+        "id": "IKIIp",
+        "name": "Ideen Inkubator Klimawende (Projektarbeit)",
+        "url": "allModules/44076_M_IKII_p.json"
+      },
+      {
+        "id": "IKIS",
+        "name": "International Summer School for Sustainability",
+        "url": "allModules/65049_M_IKIS.json"
+      },
+      {
+        "id": "IKISp",
+        "name": "International Summer School for Sustainability (Projektarbeit)",
+        "url": "allModules/65386_M_IKIS_p.json"
+      },
+      {
+        "id": "IKKA",
+        "name": "Nachhaltigkeit und Klimaschutz angewandt",
+        "url": "allModules/44223_M_IKKA.json"
+      },
+      {
+        "id": "IKKK",
+        "name": "Kommunale Klimawende",
+        "url": "allModules/44184_M_IKKK.json"
+      },
+      {
+        "id": "IKKKp",
+        "name": "Kommunale Klimawende (Projektarbeit)",
+        "url": "allModules/44187_M_IKKK_p.json"
+      },
+      {
+        "id": "IKKL",
+        "name": "Circular Economy",
+        "url": "allModules/44094_M_IKKL.json"
+      },
+      {
+        "id": "IKKLp",
+        "name": "Circular Economy (Projektarbeit)",
+        "url": "allModules/44097_M_IKKL_p.json"
+      },
+      {
+        "id": "IKKP",
+        "name": "Klimakrise: Kann die Politik die Welt noch retten?",
+        "url": "allModules/61396_M_IKKP.json"
+      },
+      {
+        "id": "IKKPp",
+        "name": "Klimakrise: Kann die Politik die Welt noch retten? (Projektarbeit)",
+        "url": "allModules/61404_M_IKKP_p.json"
+      },
+      {
+        "id": "IKLD",
+        "name": "Future Life Design: Den eigenen Lebensweg erfolgreich gestalten",
+        "url": "allModules/56925_M_IKLD.json"
+      },
+      {
+        "id": "IKLDp",
+        "name": "Future Life Design: Den eigenen Lebensweg erfolgreich gestalten (Projektarbeit)",
+        "url": "allModules/65051_M_IKLD_p.json"
+      },
+      {
+        "id": "IKLE",
+        "name": "IZM-Projekt",
+        "url": "allModules/44082_M_IKLE.json"
+      },
+      {
+        "id": "IKLEp",
+        "name": "IZM-Projekt (Projektarbeit)",
+        "url": "allModules/44085_M_IKLE_p.json"
+      },
+      {
+        "id": "IKLF",
+        "name": "Lernfähigkeit und Gedächtnis",
+        "url": "allModules/64995_M_IKLF.json"
+      },
+      {
+        "id": "IKLK",
+        "name": "Lösungsorientierte Kommunikation für dynamische Arbeitswelten",
+        "url": "allModules/44103_M_IKLK.json"
+      },
+      {
+        "id": "IKME",
+        "name": "Messbar gesund",
+        "url": "allModules/44115_M_IKME.json"
+      },
+      {
+        "id": "IKMEp",
+        "name": "Messbar gesund (Projektarbeit)",
+        "url": "allModules/56875_M_IKME_p.json"
+      },
+      {
+        "id": "IKMI",
+        "name": "Medien- und Informationskompetenz in Zeiten von KI",
+        "url": "allModules/64983_M_IKMI.json"
+      },
+      {
+        "id": "IKMIp",
+        "name": "Medien- und Informationskompetenz in Zeiten von KI (Projektarbeit)",
+        "url": "allModules/44112_M_IKMI_p.json"
+      },
+      {
+        "id": "IKMO",
+        "name": "Gemeinden & Städte von morgen. So gelingt nachhaltige Gemeindeentwicklung",
+        "url": "allModules/44055_M_IKMO.json"
+      },
+      {
+        "id": "IKMOp",
+        "name": "Gemeinden & Städte von morgen. So gelingt nachhaltige Gemeindeentwicklung (Projektarbeit)",
+        "url": "allModules/65004_M_IKMO_p.json"
+      },
+      {
+        "id": "IKNB",
+        "name": "Wasser und Klima: Nachhaltige Wasserbewirtschaftung auf Gemeindeebene",
+        "url": "allModules/44199_M_IKNB.json"
+      },
+      {
+        "id": "IKNBp",
+        "name": "Wasser und Klima: Nachhaltige Wasserbewirtschaftung auf Gemeindeebene (Projektarbeit)",
+        "url": "allModules/57170_M_IKNB_p.json"
+      },
+      {
+        "id": "IKNE",
+        "name": "Nachhaltige Ernährung für Körper, Geist und Klima",
+        "url": "allModules/65054_M_IKNE.json"
+      },
+      {
+        "id": "IKNEp",
+        "name": "Nachhaltige Ernährung für Körper, Geist und Klima (Projektarbeit)",
+        "url": "allModules/56795_M_IKNE_p.json"
+      },
+      {
+        "id": "IKNG",
+        "name": "Neue Narrative für eine nachhaltige Gesellschaft",
+        "url": "allModules/65007_M_IKNG.json"
+      },
+      {
+        "id": "IKNGp",
+        "name": "Neue Narrative für eine nachhaltige Gesellschaft (Projektarbeit)",
+        "url": "allModules/65421_M_IKNG_p.json"
+      },
+      {
+        "id": "IKNK",
+        "name": "New Work & KI",
+        "url": "allModules/65013_M_IKNK.json"
+      },
+      {
+        "id": "IKNKp",
+        "name": "New Work & KI (Projektarbeit)",
+        "url": "allModules/65395_M_IKNK_p.json"
+      },
+      {
+        "id": "IKNN",
+        "name": "Hackathon zu \"Netto-null in Gebäuden und Verkehr\"",
+        "url": "allModules/44070_M_IKNN.json"
+      },
+      {
+        "id": "IKNP",
+        "name": "Nachhaltigkeit politisch umsetzen",
+        "url": "allModules/64974_M_IKNP.json"
+      },
+      {
+        "id": "IKNPp",
+        "name": "Nachhaltigkeit politisch umsetzen (Projektarbeit)",
+        "url": "allModules/64977_M_IKNP_p.json"
+      },
+      {
+        "id": "IKNW",
+        "name": "Die Nachhaltigkeitswoche: Eventfabrik und Zukunftsworkshops",
+        "url": "allModules/56802_M_IKNW.json"
+      },
+      {
+        "id": "IKNWp",
+        "name": "Die Nachhaltigkeitswoche: Eventfabrik und Zukunftsworkshops (Projektarbeit)",
+        "url": "allModules/57681_M_IKNW_p.json"
+      },
+      {
+        "id": "IKOR",
+        "name": "Öffentliche Ringvorlesung: Verantwortung heute - zwischen Verpflichtung und Ablehnung",
+        "url": "allModules/64959_M_IKOR.json"
+      },
+      {
+        "id": "IKORp",
+        "name": "Öffentliche Ringvorlesung: Verantwortung heute - zwischen Verpflichtung und Ablehnung (Projektarbeit)",
+        "url": "allModules/64962_M_IKOR_p.json"
+      },
+      {
+        "id": "IKOW",
+        "name": "Offgrid Wasser und Sonne: Hands on",
+        "url": "allModules/56805_M_IKOW.json"
+      },
+      {
+        "id": "IKOWp",
+        "name": "Offgrid Wasser und Sonne: Hands on (Projektarbeit)",
+        "url": "allModules/65019_M_IKOW_p.json"
+      },
+      {
+        "id": "IKPE",
+        "name": "Psychologisches Empowerment in Veränderungs- und Wandlungsprozessen",
+        "url": "allModules/65056_M_IKPE.json"
+      },
+      {
+        "id": "IKPH",
+        "name": "Prototyping für Startup-Ideen beim Hackathon",
+        "url": "allModules/65021_M_IKPH.json"
+      },
+      {
+        "id": "IKPI",
+        "name": "Projekte interdisziplinär weiterführen",
+        "url": "allModules/64856_M_IKPI.json"
+      },
+      {
+        "id": "IKPIp",
+        "name": "Projekte interdisziplinär weiterführen (Projektarbeit)",
+        "url": "allModules/64860_M_IKPI_p.json"
+      },
+      {
+        "id": "IKPS",
+        "name": "Prototyping für Startup-Ideen",
+        "url": "allModules/44133_M_IKPS.json"
+      },
+      {
+        "id": "IKPSp",
+        "name": "Prototyping für Startup-Ideen (Projektarbeit)",
+        "url": "allModules/44136_M_IKPS_p.json"
+      },
+      {
+        "id": "IKPSp_BU",
+        "name": "Prototyping für Startup-Ideen",
+        "url": "allModules/65246_M_IKPS_p_BU.json"
+      },
+      {
+        "id": "IKRE",
+        "name": "Resilienz: Schlüsselkompetenz für innere Stärke",
+        "url": "allModules/44142_M_IKRE.json"
+      },
+      {
+        "id": "IKSE",
+        "name": "Strategie-Entwicklung und -Umsetzung für NPOs",
+        "url": "allModules/64980_M_IKSE.json"
+      },
+      {
+        "id": "IKSH",
+        "name": "Social and Human Robotic",
+        "url": "allModules/44145_M_IKSH.json"
+      },
+      {
+        "id": "IKSI",
+        "name": "Serious Game zur Unterstützung der Transformation von Infrastruktursystemen",
+        "url": "allModules/64971_M_IKSI.json"
+      },
+      {
+        "id": "IKSM",
+        "name": "Strategisches Management von Naturgefahren",
+        "url": "allModules/44205_M_IKSM.json"
+      },
+      {
+        "id": "IKSMp",
+        "name": "Strategisches Management von Naturgefahren (Projektarbeit)",
+        "url": "allModules/44208_M_IKSM_p.json"
+      },
+      {
+        "id": "IKSO",
+        "name": "Serious Game zur Unterstützung der Transformation sozialer und wirtschaftlich orientierter Systeme",
+        "url": "allModules/43909_M_IKSO.json"
+      },
+      {
+        "id": "IKSR",
+        "name": "Strategisches Risikomanagement von Naturgefahren",
+        "url": "allModules/64950_M_IKSR.json"
+      },
+      {
+        "id": "IKSRp",
+        "name": "Strategisches Risikomanagement von Naturgefahren (Projektarbeit)",
+        "url": "allModules/64953_M_IKSR_p.json"
+      },
+      {
+        "id": "IKSS",
+        "name": "Ski-Nation Schweiz",
+        "url": "allModules/65023_M_IKSS.json"
+      },
+      {
+        "id": "IKSSp",
+        "name": "Ski-Nation Schweiz (Projektarbeit)",
+        "url": "allModules/44217_M_IKSS_p.json"
+      },
+      {
+        "id": "IKST",
+        "name": "Starkes Ich – Starkes Team",
+        "url": "allModules/57673_M_IKST.json"
+      },
+      {
+        "id": "IKSTp",
+        "name": "Starkes Ich – Starkes Team (Projektarbeit)",
+        "url": "allModules/65026_M_IKST_p.json"
+      },
+      {
+        "id": "IKSU",
+        "name": "Startup - Weg zur Gründung",
+        "url": "allModules/44253_M_IKSU.json"
+      },
+      {
+        "id": "IKSU_BU",
+        "name": "Startup - Weg zur Gründung Kopie",
+        "url": "allModules/65400_M_IKSU_BU.json"
+      },
+      {
+        "id": "IKSUp",
+        "name": "Startup - Weg zur Gründung (Projektarbeit)",
+        "url": "allModules/44256_M_IKSU_p.json"
+      },
+      {
+        "id": "IKSUp_BU",
+        "name": "Startup - Weg zur Gründung",
+        "url": "allModules/65231_M_IKSU_p_BU.json"
+      },
+      {
+        "id": "IKSW",
+        "name": "Stadt der kurzen Wege",
+        "url": "allModules/44148_M_IKSW.json"
+      },
+      {
+        "id": "IKSWp",
+        "name": "Stadt der kurzen Wege (Projektarbeit)",
+        "url": "allModules/65029_M_IKSW_p.json"
+      },
+      {
+        "id": "IKTE",
+        "name": "The Internet of Everything",
+        "url": "allModules/44340_M_IKTE.json"
+      },
+      {
+        "id": "IKTEp",
+        "name": "The Internet of Everything (Projektarbeit)",
+        "url": "allModules/44343_M_IKTE_p.json"
+      },
+      {
+        "id": "IKTR",
+        "name": "Teaming rocks! Zusammenarbeit verstehen & Selbstführung stärken",
+        "url": "allModules/64968_M_IKTR.json"
+      },
+      {
+        "id": "IKTSV2",
+        "name": "IKTS_Vorlage 2ECTS",
+        "url": "allModules/64967_M_IKTSV2.json"
+      },
+      {
+        "id": "IKTSV3",
+        "name": "IKTS_Vorlage 3ECTS",
+        "url": "allModules/43910_M_IKTSV3.json"
+      },
+      {
+        "id": "IKTSV4",
+        "name": "IKTS_Vorlage 4ECTS",
+        "url": "allModules/43911_M_IKTSV4.json"
+      },
+      {
+        "id": "IKUG",
+        "name": "Umwelt und Gesundheit",
+        "url": "allModules/44160_M_IKUG.json"
+      },
+      {
+        "id": "IKUGp",
+        "name": "Umwelt und Gesundheit (Projektarbeit)",
+        "url": "allModules/44163_M_IKUG_p.json"
+      },
+      {
+        "id": "IKVA",
+        "name": "Virtual Reality für gesundes Leben und Altern",
+        "url": "allModules/44172_M_IKVA.json"
+      },
+      {
+        "id": "IKVA_BU",
+        "name": "Virtual Reality für gesundes Leben und Altern",
+        "url": "allModules/65409_M_IKVA_BU.json"
+      },
+      {
+        "id": "IKVAp",
+        "name": "Virtual Reality für gesundes Leben und Altern (Projektarbeit)",
+        "url": "allModules/65032_M_IKVA_p.json"
+      },
+      {
+        "id": "IKVAp_BU",
+        "name": "Virtual Reality für gesundes Leben und Altern",
+        "url": "allModules/65412_M_IKVA_p_BU.json"
+      },
+      {
+        "id": "IKVK",
+        "name": "Vielfalt, Chancengleichheit und Inklusion im KI-Zeitalter",
+        "url": "allModules/65035_M_IKVK.json"
+      },
+      {
+        "id": "IKVKp",
+        "name": "Vielfalt, Chancengleichheit und Inklusion im KI-Zeitalter (Projektarbeit)",
+        "url": "allModules/65038_M_IKVK_p.json"
+      },
+      {
+        "id": "IKVR",
+        "name": "Virtual Reality für Klima und Energie",
+        "url": "allModules/65043_M_IKVR.json"
+      },
+      {
+        "id": "IKVRp",
+        "name": "Virtual Reality für Klima und Energie (Projektarbeit)",
+        "url": "allModules/44181_M_IKVR_p.json"
+      },
+      {
+        "id": "IKVRp_BU",
+        "name": "Virtual Reality für Klima und Energie Kopie",
+        "url": "allModules/65295_M_IKVR_p_BU.json"
+      },
+      {
+        "id": "IKVW",
+        "name": "Verantwortungsvoll Wirtschaften: Unternehmen auf dem Prüfstand",
+        "url": "allModules/64944_M_IKVW.json"
+      },
+      {
+        "id": "IKVWp",
+        "name": "Verantwortungsvoll Wirtschaften: Unternehmen auf dem Prüfstand (Projektarbeit)",
+        "url": "allModules/64947_M_IKVW_p.json"
+      },
+      {
+        "id": "idks.IKAI",
+        "name": "Artificial Intelligence",
+        "url": "allModules/78662_M_idks.IKAI.json"
+      },
+      {
+        "id": "idks.IKBD",
+        "name": "My Data - Big Data",
+        "url": "allModules/57372_M_idks.IKBD.json"
+      },
+      {
+        "id": "idks.IKBW",
+        "name": "Blickwechsel",
+        "url": "allModules/57357_M_idks.IKBW.json"
+      },
+      {
+        "id": "idks.IKCC",
+        "name": "Creative Capability",
+        "url": "allModules/57443_M_idks.IKCC.json"
+      },
+      {
+        "id": "idks.IKMO",
+        "name": "Enkeltauglich?! - Gemeinde und Städte im Morgenland",
+        "url": "allModules/57448_M_idks.IKMO.json"
+      },
+      {
+        "id": "idks.IKSH",
+        "name": "Social and Human Robotic SG",
+        "url": "allModules/57354_M_idks.IKSH.json"
+      },
+      {
+        "id": "idks.IKVR",
+        "name": "Virtual and Augmented Reality",
+        "url": "allModules/57360_M_idks.IKVR.json"
+      }
+    ]
+  }
+]

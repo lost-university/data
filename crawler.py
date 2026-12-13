@@ -103,7 +103,7 @@ def set_successor_and_predecessor_for_module(module, moduleContent, modules):
             modules[predecessorModuleId]['successorModuleId'] = module['id']
 
 def set_recommended_modules_for_module(module, moduleContent):
-    if 'empfehlungen' in moduleContent: 
+    if 'empfehlungen' in moduleContent:
         for empfehlung in moduleContent['empfehlungen']:
             recommendedModuleId = getIdForModule(empfehlung['kuerzel'])
             if recommendedModuleId in modules:
@@ -113,7 +113,7 @@ def set_recommended_modules_for_module(module, moduleContent):
         for voraussetzung in moduleContent['voraussetzungen']:
             module['recommendedModuleIds'].add(getIdForModule(voraussetzung['kuerzel']))
 
-def set_deactivated_for_module(module, moduleContent): 
+def set_deactivated_for_module(module, moduleContent):
     # assumption: module is deactivated, if 'zustand' is 'deaktiviert' and either (1) 'endJahr' of 'durchfuehrungen' was last year or earlier or (2) no 'durchfuehrungen' is defined
     if 'zustand' in moduleContent and moduleContent['zustand'] == 'deaktiviert':
         if 'durchfuehrungen' not in moduleContent:
@@ -164,6 +164,7 @@ def fetch_data_for_studienordnung(url, output_directory, additional_module_urls=
                     categories[cat['id']]['modules'].append(
                         {'id': module['id'], 'name': module['name'], 'url': module['url']})
                 elif cat['id'] == 'GWRIKTS':
+                    categories.setdefault('gwr', {'modules': []})
                     categories['gwr']['modules'].append(
                         {'id': module['id'], 'name': module['name'], 'url': module['url']})
 
@@ -240,32 +241,33 @@ def fetch_data_for_studienordnung(url, output_directory, additional_module_urls=
                     continue
 
     # 'spezialisierungen' contains focuses
-    spezialisierungen = jsonContent['spezialisierungen']
-    for spez in spezialisierungen:
-        focus = {
-            'id': spez['kuerzel'],
-            'url': spez['url'],
-            'name': ' '.join(spez['bezeichnung'].split()),
-            'modules': []
-        }
-        focusContent = json.loads(requests.get(f'{BASE_URL}{spez["url"]}').content)
-        for zuordnung in focusContent['zuordnungen']:
-            moduleId = getIdForModule(zuordnung['kuerzel'])
+    if 'spezialisierungen' in jsonContent:
+        spezialisierungen = jsonContent['spezialisierungen']
+        for spez in spezialisierungen:
+            focus = {
+                'id': spez['kuerzel'],
+                'url': spez['url'],
+                'name': ' '.join(spez['bezeichnung'].split()),
+                'modules': []
+            }
+            focusContent = json.loads(requests.get(f'{BASE_URL}{spez["url"]}').content)
+            for zuordnung in focusContent['zuordnungen']:
+                moduleId = getIdForModule(zuordnung['kuerzel'])
 
-            if moduleId == 'WIoT':
-                moduleId = 'WsoT'
+                if moduleId == 'WIoT':
+                    moduleId = 'WsoT'
 
-            if moduleId in modules:
-                focus['modules'].append({
-                    'id': moduleId,
-                    'name': modules[moduleId]['name'],
-                    'url': modules[moduleId]['url']})
+                if moduleId in modules:
+                    focus['modules'].append({
+                        'id': moduleId,
+                        'name': modules[moduleId]['name'],
+                        'url': modules[moduleId]['url']})
 
-                modules[moduleId]['focuses'].append({'id': focus['id'], 'name': focus['name'], 'url': focus['url']})
+                    modules[moduleId]['focuses'].append({'id': focus['id'], 'name': focus['name'], 'url': focus['url']})
 
-        focus['modules'].sort(key = lambda x: x['id'])
-        focus['modules'] = list({m['id']: m for m in focus['modules']}.values())
-        focuses.append(focus)
+            focus['modules'].sort(key = lambda x: x['id'])
+            focus['modules'] = list({m['id']: m for m in focus['modules']}.values())
+            focuses.append(focus)
 
     # id should be unique for each module
     idsSet = set([m['id'] for m in modules.values()])
@@ -276,6 +278,12 @@ def fetch_data_for_studienordnung(url, output_directory, additional_module_urls=
 
     for category in categories:
         category['modules'].sort(key = lambda x: x['id'])
+
+    cnoid = [x for x in categories if not 'id' in x]
+    if len(cnoid) > 0:
+        print('Skipping categories that have no id: ')
+        print(cnoid)
+    categories = [x for x in categories if 'id' in x]
 
     categories.sort(key = lambda x: x['id'])
     focuses.sort(key = lambda x: x['id'])
@@ -291,6 +299,11 @@ BASE_URL = 'https://studien.ost.ch/'
 
 fetch_data_for_studienordnung('allStudies/10246_I.json', 'data23', ['allModules/28254_M_MGE.json', 'allModules/44037_M_IKBH.json', 'allModules/55066_M_IKBD.json'])
 fetch_data_for_studienordnung('allStudies/10191_I.json', 'data21', ['allModules/28254_M_MGE.json'])
+
+fetch_data_for_studienordnung('allStudies/10263_E.json', 'dataE24', [])
+fetch_data_for_studienordnung('allStudies/10198_E.json', 'dataE21', [])
+
+fetch_data_for_studienordnung('allStudies/10260_DD.json', 'dataDD24', [])
 
 for module in modules.values():
     module['categoriesForColoring'] = sorted([category['id'] for category in module['categories']])

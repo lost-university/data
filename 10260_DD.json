@@ -1,0 +1,4044 @@
+{
+  "id": 10260,
+  "kuerzel": "DD",
+  "bezeichnung": "Digital Design",
+  "versionKuerzel": "STD_24",
+  "typ": "Bachelor",
+  "art": "Studiengang",
+  "form": "Teilzeit",
+  "kredits": [
+    {
+      "id": 10781,
+      "minKredits": 40,
+      "kategorien": [
+        {
+          "id": 10158,
+          "kuerzel": "DD-UCD",
+          "bezeichnung": "User-Centered Design"
+        }
+      ]
+    },
+    {
+      "id": 10782,
+      "minKredits": 36,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering"
+        }
+      ]
+    },
+    {
+      "id": 10783,
+      "minKredits": 48,
+      "kategorien": [
+        {
+          "id": 10160,
+          "kuerzel": "DD-IF",
+          "bezeichnung": "Ideation und Facilitation"
+        }
+      ]
+    },
+    {
+      "id": 10784,
+      "minKredits": 8,
+      "kategorien": [
+        {
+          "id": 10161,
+          "kuerzel": "DD-EN",
+          "bezeichnung": "Ethik und Nachhaltigkeit"
+        }
+      ]
+    },
+    {
+      "id": 10785,
+      "minKredits": 8,
+      "kategorien": [
+        {
+          "id": 10162,
+          "kuerzel": "DD-üK",
+          "bezeichnung": "Überfachliche Kompetenzen"
+        }
+      ]
+    },
+    {
+      "id": 10786,
+      "minKredits": 16,
+      "kategorien": [
+        {
+          "id": 10163,
+          "kuerzel": "DD-VB",
+          "bezeichnung": "Vertiefungsbereich"
+        }
+      ]
+    },
+    {
+      "id": 10787,
+      "minKredits": 4,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)"
+        }
+      ]
+    },
+    {
+      "id": 10788,
+      "minKredits": 20,
+      "kategorien": [
+        {
+          "id": 10165,
+          "kuerzel": "DD-BA",
+          "bezeichnung": "Studien- und Bachelorarbeit"
+        }
+      ]
+    }
+  ],
+  "studienberater": {
+    "id": 533889,
+    "name": "Stolze",
+    "vorname": "Markus"
+  },
+  "zuordnungen": [
+    {
+      "id": 65371,
+      "kuerzel": "M_IKAG",
+      "bezeichnung": "Alternde Gesellschaften ",
+      "url": "allModules/65371_M_IKAG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65286,
+      "kuerzel": "M_IKAG_RJ",
+      "bezeichnung": "Alternde Gesellschaften",
+      "url": "allModules/65286_M_IKAG_RJ.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 43618,
+      "kuerzel": "M_PJDD5",
+      "bezeichnung": "Anwendungsprojekt 5",
+      "url": "allModules/43618_M_PJDD5.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 6,
+      "kategorien": [
+        {
+          "id": 10160,
+          "kuerzel": "DD-IF",
+          "bezeichnung": "Ideation und Facilitation",
+          "kreditpunkte": 6
+        }
+      ]
+    },
+    {
+      "id": 44202,
+      "kuerzel": "M_IKAA",
+      "bezeichnung": "Applied AI",
+      "url": "allModules/44202_M_IKAA.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65374,
+      "kuerzel": "M_IKAA_p",
+      "bezeichnung": "Applied AI",
+      "url": "allModules/65374_M_IKAA_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 57381,
+      "kuerzel": "M_IKAA",
+      "bezeichnung": "Applied AI SG",
+      "url": "allModules/57381_M_IKAA.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 57378,
+      "kuerzel": "M_IKAA_p",
+      "bezeichnung": "Applied AI SG",
+      "url": "allModules/57378_M_IKAA_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 57207,
+      "kuerzel": "M_AADL",
+      "bezeichnung": "Applied AI with Deep Learning",
+      "url": "allModules/57207_M_AADL.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 1,
+      "kategorien": [
+        {
+          "id": 10163,
+          "kuerzel": "DD-VB",
+          "bezeichnung": "Vertiefungsbereich",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 56734,
+      "kuerzel": "M_IKFD",
+      "bezeichnung": "Applied Frugal Design: Einfach gestalten, gesund leben",
+      "url": "allModules/56734_M_IKFD.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 56737,
+      "kuerzel": "M_IKFD_p",
+      "bezeichnung": "Applied Frugal Design: Einfach gestalten, gesund leben",
+      "url": "allModules/56737_M_IKFD_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 78662,
+      "kuerzel": "M_idks.IKAI",
+      "bezeichnung": "Artificial Intelligence",
+      "url": "allModules/78662_M_idks.IKAI.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 61186,
+      "kuerzel": "M_AJwn",
+      "bezeichnung": "Auf Jobsuche, was nun?",
+      "url": "allModules/61186_M_AJwn.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 4,
+      "kategorien": [
+        {
+          "id": 10163,
+          "kuerzel": "DD-VB",
+          "bezeichnung": "Vertiefungsbereich",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 57128,
+      "kuerzel": "M_AJwn",
+      "bezeichnung": "Auf Jobsuche, was nun?",
+      "url": "allModules/57128_M_AJwn.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 4,
+      "kategorien": [
+        {
+          "id": 10163,
+          "kuerzel": "DD-VB",
+          "bezeichnung": "Vertiefungsbereich",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 43718,
+      "kuerzel": "M_BADD",
+      "bezeichnung": "Bachelor-Arbeit Digital Design",
+      "url": "allModules/43718_M_BADD.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": true,
+      "istPflichtmodul": true,
+      "semEmpfehlung": 8,
+      "kategorien": [
+        {
+          "id": 10165,
+          "kuerzel": "DD-BA",
+          "bezeichnung": "Studien- und Bachelorarbeit",
+          "kreditpunkte": 12
+        }
+      ]
+    },
+    {
+      "id": 56919,
+      "kuerzel": "M_IKBH",
+      "bezeichnung": "Behavioral Design  ",
+      "url": "allModules/56919_M_IKBH.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 57357,
+      "kuerzel": "M_idks.IKBW",
+      "bezeichnung": "Blickwechsel",
+      "url": "allModules/57357_M_idks.IKBW.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44040,
+      "kuerzel": "M_IKBW",
+      "bezeichnung": "Blickwechsel",
+      "url": "allModules/44040_M_IKBW.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 28063,
+      "kuerzel": "M_Chin1",
+      "bezeichnung": "Chinesisch 1",
+      "url": "allModules/28063_M_Chin1.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0
+    },
+    {
+      "id": 36024,
+      "kuerzel": "M_Chinese2",
+      "bezeichnung": "Chinesisch 2",
+      "url": "allModules/36024_M_Chinese2.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0
+    },
+    {
+      "id": 65380,
+      "kuerzel": "M_IKKL_p_SG",
+      "bezeichnung": "Circular Economy",
+      "url": "allModules/65380_M_IKKL_p_SG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 44097,
+      "kuerzel": "M_IKKL_p",
+      "bezeichnung": "Circular Economy",
+      "url": "allModules/44097_M_IKKL_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 44094,
+      "kuerzel": "M_IKKL",
+      "bezeichnung": "Circular Economy",
+      "url": "allModules/44094_M_IKKL.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65377,
+      "kuerzel": "M_IKKL_SG",
+      "bezeichnung": "Circular Economy",
+      "url": "allModules/65377_M_IKKL_SG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 56710,
+      "kuerzel": "M_IKCC",
+      "bezeichnung": "Co-Creation und Inclusive Design Methoden",
+      "url": "allModules/56710_M_IKCC.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 56713,
+      "kuerzel": "M_IKCC_p",
+      "bezeichnung": "Co-Creation und Inclusive Design Methoden",
+      "url": "allModules/56713_M_IKCC_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 56716,
+      "kuerzel": "M_IKCG",
+      "bezeichnung": "Corporate Governance and Sustainability",
+      "url": "allModules/56716_M_IKCG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 57443,
+      "kuerzel": "M_idks.IKCC",
+      "bezeichnung": "Creative Capability",
+      "url": "allModules/57443_M_idks.IKCC.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 39093,
+      "kuerzel": "M_Dbs1",
+      "bezeichnung": "Datenbanksysteme 1",
+      "url": "allModules/39093_M_Dbs1.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 4,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 79699,
+      "kuerzel": "M_DMOD",
+      "bezeichnung": "Datenmodellierung",
+      "url": "allModules/79699_M_DMOD.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 4,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 65301,
+      "kuerzel": "M_IKDK_p_SG",
+      "bezeichnung": "Demokratie im Zeitalter von KI",
+      "url": "allModules/65301_M_IKDK_p_SG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 44043,
+      "kuerzel": "M_IKDK",
+      "bezeichnung": "Demokratie im Zeitalter von KI",
+      "url": "allModules/44043_M_IKDK.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44046,
+      "kuerzel": "M_IKDK_p",
+      "bezeichnung": "Demokratie im Zeitalter von KI",
+      "url": "allModules/44046_M_IKDK_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 65383,
+      "kuerzel": "M_IKDK_SG",
+      "bezeichnung": "Demokratie im Zeitalter von KI",
+      "url": "allModules/65383_M_IKDK_SG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 56802,
+      "kuerzel": "M_IKNW",
+      "bezeichnung": "Die Nachhaltigkeitswoche: Eventfabrik und Zukunftsworkshops",
+      "url": "allModules/56802_M_IKNW.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 57681,
+      "kuerzel": "M_IKNW_p",
+      "bezeichnung": "Die Nachhaltigkeitswoche: Eventfabrik und Zukunftsworkshops",
+      "url": "allModules/57681_M_IKNW_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 64989,
+      "kuerzel": "M_IKDL_p",
+      "bezeichnung": "Digitalisieren mit Low Code: Einen AI Chatbot selber bauen",
+      "url": "allModules/64989_M_IKDL_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 65274,
+      "kuerzel": "M_IKDL_p_SG",
+      "bezeichnung": "Digitalisieren mit Low Code: Einen AI Chatbot selber bauen",
+      "url": "allModules/65274_M_IKDL_p_SG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 61146,
+      "kuerzel": "M_IKDL",
+      "bezeichnung": "Digitalisieren mit Low Code: Einen AI Chatbot selber bauen",
+      "url": "allModules/61146_M_IKDL.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 57339,
+      "kuerzel": "M_IKDL_SG",
+      "bezeichnung": "Digitalisieren mit Low Code: Einen AI Chatbot selber bauen",
+      "url": "allModules/57339_M_IKDL_SG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 39054,
+      "kuerzel": "M_DSy",
+      "bezeichnung": "Distributed Systems",
+      "url": "allModules/39054_M_DSy.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 6,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 44241,
+      "kuerzel": "M_IKDM_A",
+      "bezeichnung": "Dream Team - Mentoringprogramm für die nächste Generation Teil A",
+      "url": "allModules/44241_M_IKDM_A.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44244,
+      "kuerzel": "M_IKDM_B",
+      "bezeichnung": "Dream Team - Mentoringprogramm für die nächste Generation Teil B",
+      "url": "allModules/44244_M_IKDM_B.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 56137,
+      "kuerzel": "M_EP_DD",
+      "bezeichnung": "Einführung in die Programmierung",
+      "url": "allModules/56137_M_EP_DD.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 1,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 56731,
+      "kuerzel": "M_IKEI_p",
+      "bezeichnung": "Einsamkeit erforschen - wirtschaftliche, gesellschaftliche und private Dimensionen",
+      "url": "allModules/56731_M_IKEI_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 56720,
+      "kuerzel": "M_IKEI",
+      "bezeichnung": "Einsamkeit erforschen - wirtschaftliche, gesellschaftliche und private Dimensionen",
+      "url": "allModules/56720_M_IKEI.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 55597,
+      "kuerzel": "M_TecBEC",
+      "bezeichnung": "English Beyond Borders: Navigating Academic & Professional Success with IELTS",
+      "url": "allModules/55597_M_TecBEC.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0
+    },
+    {
+      "id": 56496,
+      "kuerzel": "M_EnglHTw",
+      "bezeichnung": "English: How Things work",
+      "url": "allModules/56496_M_EnglHTw.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0
+    },
+    {
+      "id": 45661,
+      "kuerzel": "M_SelTec",
+      "bezeichnung": "English: Selling Technology",
+      "url": "allModules/45661_M_SelTec.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0
+    },
+    {
+      "id": 56504,
+      "kuerzel": "M_EnglScience",
+      "bezeichnung": "English: The World of Science",
+      "url": "allModules/56504_M_EnglScience.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0
+    },
+    {
+      "id": 57448,
+      "kuerzel": "M_idks.IKMO",
+      "bezeichnung": "Enkeltauglich?! - Gemeinde und Städte im Morgenland",
+      "url": "allModules/57448_M_idks.IKMO.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65139,
+      "kuerzel": "M_DD_Ewick1",
+      "bezeichnung": "Entwicklungsprojekt 1",
+      "url": "allModules/65139_M_DD_Ewick1.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 5,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 65954,
+      "kuerzel": "M_EPM2",
+      "bezeichnung": "Entwicklungsprojekt 2 (Projektmanagement)",
+      "url": "allModules/65954_M_EPM2.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 1,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 44049,
+      "kuerzel": "M_IKEK",
+      "bezeichnung": "Ethik & KI",
+      "url": "allModules/44049_M_IKEK.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44052,
+      "kuerzel": "M_IKEK_p",
+      "bezeichnung": "Ethik & KI",
+      "url": "allModules/44052_M_IKEK_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 36421,
+      "kuerzel": "M_FranzKomm",
+      "bezeichnung": "Französisch Kommunikation ",
+      "url": "allModules/36421_M_FranzKomm.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0
+    },
+    {
+      "id": 38868,
+      "kuerzel": "M_FranzKomm2",
+      "bezeichnung": "Französisch Kommunikation 2",
+      "url": "allModules/38868_M_FranzKomm2.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0
+    },
+    {
+      "id": 65051,
+      "kuerzel": "M_IKLD_p",
+      "bezeichnung": "Future Life Design: Den eigenen Lebensweg erfolgreich gestalten",
+      "url": "allModules/65051_M_IKLD_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 56925,
+      "kuerzel": "M_IKLD",
+      "bezeichnung": "Future Life Design: Den eigenen Lebensweg erfolgreich gestalten",
+      "url": "allModules/56925_M_IKLD.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 56743,
+      "kuerzel": "M_IKFL_p",
+      "bezeichnung": "Future Life Design: Successfully shaping your own life path",
+      "url": "allModules/56743_M_IKFL_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 56740,
+      "kuerzel": "M_IKFL",
+      "bezeichnung": "Future Life Design: Successfully shaping your own life path",
+      "url": "allModules/56740_M_IKFL.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 64956,
+      "kuerzel": "M_IKGD",
+      "bezeichnung": "Geheimnisse der Datensicherheit: Die CIA-Trias in der Praxis",
+      "url": "allModules/64956_M_IKGD.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65004,
+      "kuerzel": "M_IKMO_p",
+      "bezeichnung": "Gemeinden & Städte von morgen. So gelingt nachhaltige Gemeindeentwicklung",
+      "url": "allModules/65004_M_IKMO_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 44055,
+      "kuerzel": "M_IKMO",
+      "bezeichnung": "Gemeinden & Städte von morgen. So gelingt nachhaltige Gemeindeentwicklung",
+      "url": "allModules/44055_M_IKMO.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 64992,
+      "kuerzel": "M_IKGA",
+      "bezeichnung": "Generative AI in der Planung",
+      "url": "allModules/64992_M_IKGA.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44214,
+      "kuerzel": "M_IKGA_p",
+      "bezeichnung": "Generative AI in der Planung",
+      "url": "allModules/44214_M_IKGA_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 44061,
+      "kuerzel": "M_IKGL",
+      "bezeichnung": "Gesund leben und Langlebigkeit ",
+      "url": "allModules/44061_M_IKGL.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44067,
+      "kuerzel": "M_IKAK_p",
+      "bezeichnung": "Gesundes Altern mit Hilfe von künstlicher Intelligenz",
+      "url": "allModules/44067_M_IKAK_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 44064,
+      "kuerzel": "M_IKAK",
+      "bezeichnung": "Gesundes Altern mit Hilfe von künstlicher Intelligenz ",
+      "url": "allModules/44064_M_IKAK.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 57384,
+      "kuerzel": "M_IKAK",
+      "bezeichnung": "Gesundes Altern mit Hilfe von künstlicher Intelligenz  SG",
+      "url": "allModules/57384_M_IKAK.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 57387,
+      "kuerzel": "M_IKAK_p",
+      "bezeichnung": "Gesundes Altern mit Hilfe von künstlicher Intelligenz SG",
+      "url": "allModules/57387_M_IKAK_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 44070,
+      "kuerzel": "M_IKNN",
+      "bezeichnung": "Hackathon zu \"Netto-null in Gebäuden und Verkehr\"  ",
+      "url": "allModules/44070_M_IKNN.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 61049,
+      "kuerzel": "M_HoC",
+      "bezeichnung": "Hands-on Chatbots",
+      "url": "allModules/61049_M_HoC.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 43584,
+      "kuerzel": "M_Idea1",
+      "bezeichnung": "Ideation 1 (Entwicklungsprozesse)",
+      "url": "allModules/43584_M_Idea1.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 4,
+      "kategorien": [
+        {
+          "id": 10160,
+          "kuerzel": "DD-IF",
+          "bezeichnung": "Ideation und Facilitation",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 43594,
+      "kuerzel": "M_Idea2",
+      "bezeichnung": "Ideation 2 (Produktmanagement)",
+      "url": "allModules/43594_M_Idea2.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 5,
+      "kategorien": [
+        {
+          "id": 10160,
+          "kuerzel": "DD-IF",
+          "bezeichnung": "Ideation und Facilitation",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 43606,
+      "kuerzel": "M_Idea3",
+      "bezeichnung": "Ideation 3 (Product Analytics)",
+      "url": "allModules/43606_M_Idea3.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 6,
+      "kategorien": [
+        {
+          "id": 10160,
+          "kuerzel": "DD-IF",
+          "bezeichnung": "Ideation und Facilitation",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 44076,
+      "kuerzel": "M_IKII_p",
+      "bezeichnung": "Ideen Inkubator Klimawende",
+      "url": "allModules/44076_M_IKII_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 44073,
+      "kuerzel": "M_IKII",
+      "bezeichnung": "Ideen Inkubator Klimawende ",
+      "url": "allModules/44073_M_IKII.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 64967,
+      "kuerzel": "M_IKTSV2",
+      "bezeichnung": "IKTS_Vorlage 2ECTS",
+      "url": "allModules/64967_M_IKTSV2.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 43910,
+      "kuerzel": "M_IKTSV3",
+      "bezeichnung": "IKTS_Vorlage 3ECTS",
+      "url": "allModules/43910_M_IKTSV3.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 43911,
+      "kuerzel": "M_IKTSV4",
+      "bezeichnung": "IKTS_Vorlage 4ECTS",
+      "url": "allModules/43911_M_IKTSV4.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 56645,
+      "kuerzel": "M_IVUCD",
+      "bezeichnung": "Individuelle Vertiefungsarbeit User-Centered Design",
+      "url": "allModules/56645_M_IVUCD.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 1,
+      "kategorien": [
+        {
+          "id": 10158,
+          "kuerzel": "DD-UCD",
+          "bezeichnung": "User-Centered Design",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 55787,
+      "kuerzel": "M_IVWE",
+      "bezeichnung": "Individuelle Vertiefungsarbeit Web Engineering",
+      "url": "allModules/55787_M_IVWE.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 1,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 65946,
+      "kuerzel": "M_IME",
+      "bezeichnung": "Integrale Markenentwicklung",
+      "url": "allModules/65946_M_IME.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 2,
+      "kategorien": [
+        {
+          "id": 10163,
+          "kuerzel": "DD-VB",
+          "bezeichnung": "Vertiefungsbereich",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 44079,
+      "kuerzel": "M_IKIE",
+      "bezeichnung": "Interdisziplinär entwickeln - gerüstet für die technikbasierte Arbeitswelt",
+      "url": "allModules/44079_M_IKIE.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65386,
+      "kuerzel": "M_IKIS_p",
+      "bezeichnung": "International Summer School for Sustainability",
+      "url": "allModules/65386_M_IKIS_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 65049,
+      "kuerzel": "M_IKIS",
+      "bezeichnung": "International Summer School for Sustainability",
+      "url": "allModules/65049_M_IKIS.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 36015,
+      "kuerzel": "M_Ital1",
+      "bezeichnung": "Italienisch 1",
+      "url": "allModules/36015_M_Ital1.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0
+    },
+    {
+      "id": 36011,
+      "kuerzel": "M_Ital2",
+      "bezeichnung": "Italienisch 2",
+      "url": "allModules/36011_M_Ital2.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0
+    },
+    {
+      "id": 44082,
+      "kuerzel": "M_IKLE",
+      "bezeichnung": "IZM-Projekt",
+      "url": "allModules/44082_M_IKLE.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44085,
+      "kuerzel": "M_IKLE_p",
+      "bezeichnung": "IZM-Projekt",
+      "url": "allModules/44085_M_IKLE_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 28088,
+      "kuerzel": "M_Jap1",
+      "bezeichnung": "Japanisch 1",
+      "url": "allModules/28088_M_Jap1.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0
+    },
+    {
+      "id": 28093,
+      "kuerzel": "M_Jap2",
+      "bezeichnung": "Japanisch 2",
+      "url": "allModules/28093_M_Jap2.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0
+    },
+    {
+      "id": 56959,
+      "kuerzel": "M_Kat_IKTS",
+      "bezeichnung": "Kategorie IKTS",
+      "url": "allModules/56959_M_Kat_IKTS.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 66072,
+      "kuerzel": "M_Kat_DD_WB",
+      "bezeichnung": "Kategorie Webengineering",
+      "url": "allModules/66072_M_Kat_DD_WB.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10162,
+          "kuerzel": "DD-üK",
+          "bezeichnung": "Überfachliche Kompetenzen",
+          "kreditpunkte": 15
+        }
+      ]
+    },
+    {
+      "id": 44091,
+      "kuerzel": "M_IKGE_p",
+      "bezeichnung": "Klimagerechte Stadt- und Gemeindeentwicklung ",
+      "url": "allModules/44091_M_IKGE_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 44088,
+      "kuerzel": "M_IKGE",
+      "bezeichnung": "Klimagerechte Stadt- und Gemeindeentwicklung ",
+      "url": "allModules/44088_M_IKGE.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 61396,
+      "kuerzel": "M_IKKP",
+      "bezeichnung": "Klimakrise: Kann die Politik die Welt noch retten?",
+      "url": "allModules/61396_M_IKKP.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 61404,
+      "kuerzel": "M_IKKP_p",
+      "bezeichnung": "Klimakrise: Kann die Politik die Welt noch retten?",
+      "url": "allModules/61404_M_IKKP_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 65292,
+      "kuerzel": "M_IKKP_p_RJ",
+      "bezeichnung": "Klimakrise: Kann die Politik die Welt noch retten? Kopie",
+      "url": "allModules/65292_M_IKKP_p_RJ.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 65046,
+      "kuerzel": "M_IKGS",
+      "bezeichnung": "Knowhow und Technologien für nachhaltige Entwicklung im globalen Süden ",
+      "url": "allModules/65046_M_IKGS.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65180,
+      "kuerzel": "M_IKGS_p",
+      "bezeichnung": "Knowhow und Technologien für nachhaltige Entwicklung im globalen Süden ",
+      "url": "allModules/65180_M_IKGS_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 44184,
+      "kuerzel": "M_IKKK",
+      "bezeichnung": "Kommunale Klimawende",
+      "url": "allModules/44184_M_IKKK.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44187,
+      "kuerzel": "M_IKKK_p",
+      "bezeichnung": "Kommunale Klimawende",
+      "url": "allModules/44187_M_IKKK_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 55069,
+      "kuerzel": "M_KomPr",
+      "bezeichnung": "Kommunikation & Präsentation",
+      "url": "allModules/55069_M_KomPr.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": true,
+      "semEmpfehlung": 1,
+      "kategorien": [
+        {
+          "id": 10162,
+          "kuerzel": "DD-üK",
+          "bezeichnung": "Überfachliche Kompetenzen",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 37397,
+      "kuerzel": "M_KommIng2",
+      "bezeichnung": "Kommunikation 2 für IngenieurInnen  (Teamkommunikation)",
+      "url": "allModules/37397_M_KommIng2.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 2,
+      "kategorien": [
+        {
+          "id": 10162,
+          "kuerzel": "DD-üK",
+          "bezeichnung": "Überfachliche Kompetenzen",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 64995,
+      "kuerzel": "M_IKLF",
+      "bezeichnung": "Lernfähigkeit und Gedächtnis",
+      "url": "allModules/64995_M_IKLF.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44232,
+      "kuerzel": "M_IKDH_p",
+      "bezeichnung": "Lernlabor «Digitalisieren Hands-on»",
+      "url": "allModules/44232_M_IKDH_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 65243,
+      "kuerzel": "M_IKDH_p_SG",
+      "bezeichnung": "Lernlabor «Digitalisieren Hands-on»",
+      "url": "allModules/65243_M_IKDH_p_SG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 65389,
+      "kuerzel": "M_IKDH_SG",
+      "bezeichnung": "Lernlabor «Digitalisieren Hands-on»",
+      "url": "allModules/65389_M_IKDH_SG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44235,
+      "kuerzel": "M_IKDH",
+      "bezeichnung": "Lernlabor «Digitalisieren Hands-on»",
+      "url": "allModules/44235_M_IKDH.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44103,
+      "kuerzel": "M_IKLK",
+      "bezeichnung": "Lösungsorientierte Kommunikation für dynamische Arbeitswelten ",
+      "url": "allModules/44103_M_IKLK.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 61424,
+      "kuerzel": "M_MASAL",
+      "bezeichnung": "Marketing und Sales",
+      "url": "allModules/61424_M_MASAL.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10163,
+          "kuerzel": "DD-VB",
+          "bezeichnung": "Vertiefungsbereich",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44112,
+      "kuerzel": "M_IKMI_p",
+      "bezeichnung": "Medien- und Informationskompetenz in Zeiten von KI",
+      "url": "allModules/44112_M_IKMI_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 64983,
+      "kuerzel": "M_IKMI",
+      "bezeichnung": "Medien- und Informationskompetenz in Zeiten von KI ",
+      "url": "allModules/64983_M_IKMI.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44115,
+      "kuerzel": "M_IKME",
+      "bezeichnung": "Messbar gesund",
+      "url": "allModules/44115_M_IKME.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 56875,
+      "kuerzel": "M_IKME_p",
+      "bezeichnung": "Messbar gesund",
+      "url": "allModules/56875_M_IKME_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 57372,
+      "kuerzel": "M_idks.IKBD",
+      "bezeichnung": "My Data - Big Data",
+      "url": "allModules/57372_M_idks.IKBD.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65054,
+      "kuerzel": "M_IKNE",
+      "bezeichnung": "Nachhaltige Ernährung für Körper, Geist und Klima",
+      "url": "allModules/65054_M_IKNE.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 56795,
+      "kuerzel": "M_IKNE_p",
+      "bezeichnung": "Nachhaltige Ernährung für Körper, Geist und Klima",
+      "url": "allModules/56795_M_IKNE_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 57326,
+      "kuerzel": "M_DD_NuE",
+      "bezeichnung": "Nachhaltigkeit & Ethik",
+      "url": "allModules/57326_M_DD_NuE.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 2,
+      "kategorien": [
+        {
+          "id": 10161,
+          "kuerzel": "DD-EN",
+          "bezeichnung": "Ethik und Nachhaltigkeit",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 64977,
+      "kuerzel": "M_IKNP_p",
+      "bezeichnung": "Nachhaltigkeit politisch umsetzen",
+      "url": "allModules/64977_M_IKNP_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 64974,
+      "kuerzel": "M_IKNP",
+      "bezeichnung": "Nachhaltigkeit politisch umsetzen",
+      "url": "allModules/64974_M_IKNP.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44223,
+      "kuerzel": "M_IKKA",
+      "bezeichnung": "Nachhaltigkeit und Klimaschutz angewandt",
+      "url": "allModules/44223_M_IKKA.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65007,
+      "kuerzel": "M_IKNG",
+      "bezeichnung": "Neue Narrative für eine nachhaltige Gesellschaft ",
+      "url": "allModules/65007_M_IKNG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65421,
+      "kuerzel": "M_IKNG_p",
+      "bezeichnung": "Neue Narrative für eine nachhaltige Gesellschaft",
+      "url": "allModules/65421_M_IKNG_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 65395,
+      "kuerzel": "M_IKNK_p",
+      "bezeichnung": "New Work & KI",
+      "url": "allModules/65395_M_IKNK_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 65013,
+      "kuerzel": "M_IKNK",
+      "bezeichnung": "New Work & KI",
+      "url": "allModules/65013_M_IKNK.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65237,
+      "kuerzel": "M_IKNK_p_SG",
+      "bezeichnung": "New Work & KI",
+      "url": "allModules/65237_M_IKNK_p_SG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 65234,
+      "kuerzel": "M_IKNK_p_RJ",
+      "bezeichnung": "New Work & KI",
+      "url": "allModules/65234_M_IKNK_p_RJ.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 65392,
+      "kuerzel": "M_IKNK_SG",
+      "bezeichnung": "New Work & KI Kopie",
+      "url": "allModules/65392_M_IKNK_SG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 43813,
+      "kuerzel": "M_OOP1",
+      "bezeichnung": "Objektorientierte Programmierung 1",
+      "url": "allModules/43813_M_OOP1.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 1,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 38910,
+      "kuerzel": "M_OOP2",
+      "bezeichnung": "Objektorientierte Programmierung 2",
+      "url": "allModules/38910_M_OOP2.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 2,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 64959,
+      "kuerzel": "M_IKOR",
+      "bezeichnung": "Öffentliche Ringvorlesung: Verantwortung heute - zwischen Verpflichtung und Ablehnung",
+      "url": "allModules/64959_M_IKOR.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 64962,
+      "kuerzel": "M_IKOR_p",
+      "bezeichnung": "Öffentliche Ringvorlesung: Verantwortung heute - zwischen Verpflichtung und Ablehnung",
+      "url": "allModules/64962_M_IKOR_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 65019,
+      "kuerzel": "M_IKOW_p",
+      "bezeichnung": "Offgrid Wasser und Sonne: Hands on",
+      "url": "allModules/65019_M_IKOW_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 56805,
+      "kuerzel": "M_IKOW",
+      "bezeichnung": "Offgrid Wasser und Sonne: Hands on",
+      "url": "allModules/56805_M_IKOW.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65398,
+      "kuerzel": "M_IKOW_SG",
+      "bezeichnung": "Offgrid Wasser und Sonne: Hands on Kopie",
+      "url": "allModules/65398_M_IKOW_SG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 45683,
+      "kuerzel": "M_InfSem1",
+      "bezeichnung": "Physical Computing",
+      "url": "allModules/45683_M_InfSem1.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 1,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 57180,
+      "kuerzel": "M_PWWD",
+      "bezeichnung": "Praxiswoche Webdesign",
+      "url": "allModules/57180_M_PWWD.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 4,
+      "kategorien": [
+        {
+          "id": 10163,
+          "kuerzel": "DD-VB",
+          "bezeichnung": "Vertiefungsbereich",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65930,
+      "kuerzel": "M_PDLAB",
+      "bezeichnung": "Produktdesign Lab",
+      "url": "allModules/65930_M_PDLAB.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10160,
+          "kuerzel": "DD-IF",
+          "bezeichnung": "Ideation und Facilitation",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 57221,
+      "kuerzel": "M_ProgPy",
+      "bezeichnung": "Programmieren mit Python",
+      "url": "allModules/57221_M_ProgPy.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 1,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 43572,
+      "kuerzel": "M_PJDD1",
+      "bezeichnung": "Projekt 1 ",
+      "url": "allModules/43572_M_PJDD1.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 2,
+      "kategorien": [
+        {
+          "id": 10160,
+          "kuerzel": "DD-IF",
+          "bezeichnung": "Ideation und Facilitation",
+          "kreditpunkte": 6
+        }
+      ]
+    },
+    {
+      "id": 43586,
+      "kuerzel": "M_PJDD2",
+      "bezeichnung": "Projekt 2",
+      "url": "allModules/43586_M_PJDD2.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": true,
+      "semEmpfehlung": 3,
+      "kategorien": [
+        {
+          "id": 10160,
+          "kuerzel": "DD-IF",
+          "bezeichnung": "Ideation und Facilitation",
+          "kreditpunkte": 6
+        }
+      ]
+    },
+    {
+      "id": 57322,
+      "kuerzel": "M_PJDD2",
+      "bezeichnung": "Projekt 2",
+      "url": "allModules/57322_M_PJDD2.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": true,
+      "semEmpfehlung": 3,
+      "kategorien": [
+        {
+          "id": 10160,
+          "kuerzel": "DD-IF",
+          "bezeichnung": "Ideation und Facilitation",
+          "kreditpunkte": 6
+        }
+      ]
+    },
+    {
+      "id": 61079,
+      "kuerzel": "M_PJDD3",
+      "bezeichnung": "Projekt 3",
+      "url": "allModules/61079_M_PJDD3.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 4,
+      "kategorien": [
+        {
+          "id": 10160,
+          "kuerzel": "DD-IF",
+          "bezeichnung": "Ideation und Facilitation",
+          "kreditpunkte": 6
+        }
+      ]
+    },
+    {
+      "id": 43610,
+      "kuerzel": "M_PJDD4",
+      "bezeichnung": "Projekt 4",
+      "url": "allModules/43610_M_PJDD4.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": true,
+      "semEmpfehlung": 5,
+      "kategorien": [
+        {
+          "id": 10160,
+          "kuerzel": "DD-IF",
+          "bezeichnung": "Ideation und Facilitation",
+          "kreditpunkte": 6
+        }
+      ]
+    },
+    {
+      "id": 64856,
+      "kuerzel": "M_IKPI",
+      "bezeichnung": "Projekte interdisziplinär weiterführen",
+      "url": "allModules/64856_M_IKPI.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 64860,
+      "kuerzel": "M_IKPI_p",
+      "bezeichnung": "Projekte interdisziplinär weiterführen",
+      "url": "allModules/64860_M_IKPI_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 44136,
+      "kuerzel": "M_IKPS_p",
+      "bezeichnung": "Prototyping für Startup-Ideen",
+      "url": "allModules/44136_M_IKPS_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 44133,
+      "kuerzel": "M_IKPS",
+      "bezeichnung": "Prototyping für Startup-Ideen",
+      "url": "allModules/44133_M_IKPS.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65246,
+      "kuerzel": "M_IKPS_p_BU",
+      "bezeichnung": "Prototyping für Startup-Ideen",
+      "url": "allModules/65246_M_IKPS_p_BU.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 65021,
+      "kuerzel": "M_IKPH",
+      "bezeichnung": "Prototyping für Startup-Ideen beim Hackathon",
+      "url": "allModules/65021_M_IKPH.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65950,
+      "kuerzel": "M_PAI",
+      "bezeichnung": "Prototyping mit AI",
+      "url": "allModules/65950_M_PAI.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 1,
+      "kategorien": [
+        {
+          "id": 10163,
+          "kuerzel": "DD-VB",
+          "bezeichnung": "Vertiefungsbereich",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 61009,
+      "kuerzel": "M_MuT",
+      "bezeichnung": "Psychologische Grundlagen im Digital Design",
+      "url": "allModules/61009_M_MuT.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 1,
+      "kategorien": [
+        {
+          "id": 10158,
+          "kuerzel": "DD-UCD",
+          "bezeichnung": "User-Centered Design",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 65056,
+      "kuerzel": "M_IKPE",
+      "bezeichnung": "Psychologisches Empowerment in Veränderungs- und Wandlungsprozessen",
+      "url": "allModules/65056_M_IKPE.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44142,
+      "kuerzel": "M_IKRE",
+      "bezeichnung": "Resilienz: Schlüsselkompetenz für innere Stärke ",
+      "url": "allModules/44142_M_IKRE.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 39203,
+      "kuerzel": "M_SEP1",
+      "bezeichnung": "SE Practices 1",
+      "url": "allModules/39203_M_SEP1.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 5,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 57233,
+      "kuerzel": "M_SEP2",
+      "bezeichnung": "SE Practices 2",
+      "url": "allModules/57233_M_SEP2.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 6,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 43712,
+      "kuerzel": "M_SEProj",
+      "bezeichnung": "SE Project",
+      "url": "allModules/43712_M_SEProj.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 6,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 56707,
+      "kuerzel": "M_IKBF",
+      "bezeichnung": "Selbststeuerung im Beruf",
+      "url": "allModules/56707_M_IKBF.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 43909,
+      "kuerzel": "M_IKSO",
+      "bezeichnung": "Serious Game zur Unterstützung der Transformation sozialer und wirtschaftlich orientierter Systeme",
+      "url": "allModules/43909_M_IKSO.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 64971,
+      "kuerzel": "M_IKSI",
+      "bezeichnung": "Serious Game zur Unterstützung der Transformation von Infrastruktursystemen",
+      "url": "allModules/64971_M_IKSI.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65023,
+      "kuerzel": "M_IKSS",
+      "bezeichnung": "Ski-Nation Schweiz",
+      "url": "allModules/65023_M_IKSS.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44217,
+      "kuerzel": "M_IKSS_p",
+      "bezeichnung": "Ski-Nation Schweiz",
+      "url": "allModules/44217_M_IKSS_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 44145,
+      "kuerzel": "M_IKSH",
+      "bezeichnung": "Social and Human Robotic ",
+      "url": "allModules/44145_M_IKSH.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 57354,
+      "kuerzel": "M_idks.IKSH",
+      "bezeichnung": "Social and Human Robotic  SG",
+      "url": "allModules/57354_M_idks.IKSH.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 28097,
+      "kuerzel": "M_Span1",
+      "bezeichnung": "Spanisch 1",
+      "url": "allModules/28097_M_Span1.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0
+    },
+    {
+      "id": 44428,
+      "kuerzel": "M_Span2",
+      "bezeichnung": "Spanisch 2",
+      "url": "allModules/44428_M_Span2.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0
+    },
+    {
+      "id": 65029,
+      "kuerzel": "M_IKSW_p",
+      "bezeichnung": "Stadt der kurzen Wege",
+      "url": "allModules/65029_M_IKSW_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 44148,
+      "kuerzel": "M_IKSW",
+      "bezeichnung": "Stadt der kurzen Wege ",
+      "url": "allModules/44148_M_IKSW.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 57673,
+      "kuerzel": "M_IKST",
+      "bezeichnung": "Starkes Ich – Starkes Team",
+      "url": "allModules/57673_M_IKST.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65252,
+      "kuerzel": "M_IKST_RJ",
+      "bezeichnung": "Starkes Ich – Starkes Team",
+      "url": "allModules/65252_M_IKST_RJ.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65240,
+      "kuerzel": "M_IKST_p_RJ",
+      "bezeichnung": "Starkes Ich – Starkes Team",
+      "url": "allModules/65240_M_IKST_p_RJ.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 65026,
+      "kuerzel": "M_IKST_p",
+      "bezeichnung": "Starkes Ich – Starkes Team",
+      "url": "allModules/65026_M_IKST_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 44256,
+      "kuerzel": "M_IKSU_p",
+      "bezeichnung": "Startup - Weg zur Gründung",
+      "url": "allModules/44256_M_IKSU_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 44253,
+      "kuerzel": "M_IKSU",
+      "bezeichnung": "Startup - Weg zur Gründung",
+      "url": "allModules/44253_M_IKSU.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65231,
+      "kuerzel": "M_IKSU_p_BU",
+      "bezeichnung": "Startup - Weg zur Gründung",
+      "url": "allModules/65231_M_IKSU_p_BU.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 65298,
+      "kuerzel": "M_IKSU_p_SG",
+      "bezeichnung": "Startup - Weg zur Gründung Kopie",
+      "url": "allModules/65298_M_IKSU_p_SG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 65400,
+      "kuerzel": "M_IKSU_BU",
+      "bezeichnung": "Startup - Weg zur Gründung Kopie",
+      "url": "allModules/65400_M_IKSU_BU.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 57332,
+      "kuerzel": "M_StatWiss",
+      "bezeichnung": "Statistische & wissenschaftliche Grundlagen",
+      "url": "allModules/57332_M_StatWiss.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 3,
+      "kategorien": [
+        {
+          "id": 10158,
+          "kuerzel": "DD-UCD",
+          "bezeichnung": "User-Centered Design",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 64980,
+      "kuerzel": "M_IKSE",
+      "bezeichnung": "Strategie-Entwicklung und -Umsetzung für NPOs",
+      "url": "allModules/64980_M_IKSE.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44205,
+      "kuerzel": "M_IKSM",
+      "bezeichnung": "Strategisches Management von Naturgefahren",
+      "url": "allModules/44205_M_IKSM.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44208,
+      "kuerzel": "M_IKSM_p",
+      "bezeichnung": "Strategisches Management von Naturgefahren",
+      "url": "allModules/44208_M_IKSM_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 64953,
+      "kuerzel": "M_IKSR_p",
+      "bezeichnung": "Strategisches Risikomanagement von Naturgefahren",
+      "url": "allModules/64953_M_IKSR_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 64950,
+      "kuerzel": "M_IKSR",
+      "bezeichnung": "Strategisches Risikomanagement von Naturgefahren",
+      "url": "allModules/64950_M_IKSR.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 43721,
+      "kuerzel": "M_SADD",
+      "bezeichnung": "Studienarbeit Digital Design",
+      "url": "allModules/43721_M_SADD.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": true,
+      "semEmpfehlung": 7,
+      "kategorien": [
+        {
+          "id": 10165,
+          "kuerzel": "DD-BA",
+          "bezeichnung": "Studien- und Bachelorarbeit",
+          "kreditpunkte": 8
+        }
+      ]
+    },
+    {
+      "id": 64968,
+      "kuerzel": "M_IKTR",
+      "bezeichnung": "Teaming rocks! Zusammenarbeit verstehen & Selbstführung stärken",
+      "url": "allModules/64968_M_IKTR.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 56749,
+      "kuerzel": "M_DD_TuG",
+      "bezeichnung": "Technologie und Gesellschaft",
+      "url": "allModules/56749_M_DD_TuG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 2,
+      "kategorien": [
+        {
+          "id": 10161,
+          "kuerzel": "DD-EN",
+          "bezeichnung": "Ethik und Nachhaltigkeit",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 44340,
+      "kuerzel": "M_IKTE",
+      "bezeichnung": "The Internet of Everything",
+      "url": "allModules/44340_M_IKTE.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44343,
+      "kuerzel": "M_IKTE_p",
+      "bezeichnung": "The Internet of Everything",
+      "url": "allModules/44343_M_IKTE_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 60009,
+      "kuerzel": "M_Kat_DD_Ük",
+      "bezeichnung": "Überfachliche Kompetenzen",
+      "url": "allModules/60009_M_Kat_DD_Ük.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10162,
+          "kuerzel": "DD-üK",
+          "bezeichnung": "Überfachliche Kompetenzen",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 44160,
+      "kuerzel": "M_IKUG",
+      "bezeichnung": "Umwelt und Gesundheit ",
+      "url": "allModules/44160_M_IKUG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44163,
+      "kuerzel": "M_IKUG_p",
+      "bezeichnung": "Umwelt und Gesundheit",
+      "url": "allModules/44163_M_IKUG_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 43555,
+      "kuerzel": "M_UCD1",
+      "bezeichnung": "User-Centered Design 1 (Prototyping)",
+      "url": "allModules/43555_M_UCD1.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 1,
+      "kategorien": [
+        {
+          "id": 10158,
+          "kuerzel": "DD-UCD",
+          "bezeichnung": "User-Centered Design",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 61021,
+      "kuerzel": "M_UCD2",
+      "bezeichnung": "User-Centered Design 2 (User Research)",
+      "url": "allModules/61021_M_UCD2.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 2,
+      "kategorien": [
+        {
+          "id": 10158,
+          "kuerzel": "DD-UCD",
+          "bezeichnung": "User-Centered Design",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 43578,
+      "kuerzel": "M_UCD3",
+      "bezeichnung": "User-Centered Design 3 (Entwerfen und Evaluieren)",
+      "url": "allModules/43578_M_UCD3.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 3,
+      "kategorien": [
+        {
+          "id": 10158,
+          "kuerzel": "DD-UCD",
+          "bezeichnung": "User-Centered Design",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 57716,
+      "kuerzel": "M_UCD3",
+      "bezeichnung": "User-Centered Design 3 (Entwerfen und Evaluieren)",
+      "url": "allModules/57716_M_UCD3.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 3,
+      "kategorien": [
+        {
+          "id": 10158,
+          "kuerzel": "DD-UCD",
+          "bezeichnung": "User-Centered Design",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 43590,
+      "kuerzel": "M_UCD4",
+      "bezeichnung": "User-Centered Design 4 (UX im Unternehmen)",
+      "url": "allModules/43590_M_UCD4.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 4,
+      "kategorien": [
+        {
+          "id": 10158,
+          "kuerzel": "DD-UCD",
+          "bezeichnung": "User-Centered Design",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 79945,
+      "kuerzel": "M_UCD5",
+      "bezeichnung": "User-Centered Design 5 (Human-Centered AI)",
+      "url": "allModules/79945_M_UCD5.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 5,
+      "kategorien": [
+        {
+          "id": 10158,
+          "kuerzel": "DD-UCD",
+          "bezeichnung": "User-Centered Design",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 43614,
+      "kuerzel": "M_UCD6",
+      "bezeichnung": "User-Centered Design 6 (Persuasive Computing)",
+      "url": "allModules/43614_M_UCD6.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 6,
+      "kategorien": [
+        {
+          "id": 10158,
+          "kuerzel": "DD-UCD",
+          "bezeichnung": "User-Centered Design",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 64944,
+      "kuerzel": "M_IKVW",
+      "bezeichnung": "Verantwortungsvoll Wirtschaften: Unternehmen auf dem Prüfstand",
+      "url": "allModules/64944_M_IKVW.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 64947,
+      "kuerzel": "M_IKVW_p",
+      "bezeichnung": "Verantwortungsvoll Wirtschaften: Unternehmen auf dem Prüfstand",
+      "url": "allModules/64947_M_IKVW_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 65038,
+      "kuerzel": "M_IKVK_p",
+      "bezeichnung": "Vielfalt, Chancengleichheit und Inklusion im KI-Zeitalter",
+      "url": "allModules/65038_M_IKVK_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 65035,
+      "kuerzel": "M_IKVK",
+      "bezeichnung": "Vielfalt, Chancengleichheit und Inklusion im KI-Zeitalter ",
+      "url": "allModules/65035_M_IKVK.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65403,
+      "kuerzel": "M_IKVK_SG",
+      "bezeichnung": "Vielfalt, Chancengleichheit und Inklusion im KI-Zeitalter  Kopie",
+      "url": "allModules/65403_M_IKVK_SG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65406,
+      "kuerzel": "M_IKVK_p_SG",
+      "bezeichnung": "Vielfalt, Chancengleichheit und Inklusion im KI-Zeitalter Kopie",
+      "url": "allModules/65406_M_IKVK_p_SG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 57360,
+      "kuerzel": "M_idks.IKVR",
+      "bezeichnung": "Virtual and Augmented Reality",
+      "url": "allModules/57360_M_idks.IKVR.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65032,
+      "kuerzel": "M_IKVA_p",
+      "bezeichnung": "Virtual Reality für gesundes Leben und Altern",
+      "url": "allModules/65032_M_IKVA_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 44172,
+      "kuerzel": "M_IKVA",
+      "bezeichnung": "Virtual Reality für gesundes Leben und Altern",
+      "url": "allModules/44172_M_IKVA.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65412,
+      "kuerzel": "M_IKVA_p_BU",
+      "bezeichnung": "Virtual Reality für gesundes Leben und Altern",
+      "url": "allModules/65412_M_IKVA_p_BU.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 65409,
+      "kuerzel": "M_IKVA_BU",
+      "bezeichnung": "Virtual Reality für gesundes Leben und Altern",
+      "url": "allModules/65409_M_IKVA_BU.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 44181,
+      "kuerzel": "M_IKVR_p",
+      "bezeichnung": "Virtual Reality für Klima und Energie",
+      "url": "allModules/44181_M_IKVR_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 65043,
+      "kuerzel": "M_IKVR",
+      "bezeichnung": "Virtual Reality für Klima und Energie ",
+      "url": "allModules/65043_M_IKVR.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65415,
+      "kuerzel": "M_IKVR_p_SG",
+      "bezeichnung": "Virtual Reality für Klima und Energie",
+      "url": "allModules/65415_M_IKVR_p_SG.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 65255,
+      "kuerzel": "M_IKVR_RJ",
+      "bezeichnung": "Virtual Reality für Klima und Energie",
+      "url": "allModules/65255_M_IKVR_RJ.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 65295,
+      "kuerzel": "M_IKVR_p_BU",
+      "bezeichnung": "Virtual Reality für Klima und Energie Kopie",
+      "url": "allModules/65295_M_IKVR_p_BU.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 3
+        }
+      ]
+    },
+    {
+      "id": 43560,
+      "kuerzel": "M_VD1",
+      "bezeichnung": "Visuelles Design 1",
+      "url": "allModules/43560_M_VD1.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 1,
+      "kategorien": [
+        {
+          "id": 10158,
+          "kuerzel": "DD-UCD",
+          "bezeichnung": "User-Centered Design",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 43568,
+      "kuerzel": "M_VD2",
+      "bezeichnung": "Visuelles Design 2",
+      "url": "allModules/43568_M_VD2.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 2,
+      "kategorien": [
+        {
+          "id": 10158,
+          "kuerzel": "DD-UCD",
+          "bezeichnung": "User-Centered Design",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 55091,
+      "kuerzel": "KatWahlPfliBer",
+      "bezeichnung": "Wahlpflichtbereich",
+      "url": "allModules/55091_KatWahlPfliBer.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10163,
+          "kuerzel": "DD-VB",
+          "bezeichnung": "Vertiefungsbereich",
+          "kreditpunkte": 16
+        }
+      ]
+    },
+    {
+      "id": 57170,
+      "kuerzel": "M_IKNB_p",
+      "bezeichnung": "Wasser und Klima: Nachhaltige Wasserbewirtschaftung auf Gemeindeebene",
+      "url": "allModules/57170_M_IKNB_p.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 44199,
+      "kuerzel": "M_IKNB",
+      "bezeichnung": "Wasser und Klima: Nachhaltige Wasserbewirtschaftung auf Gemeindeebene",
+      "url": "allModules/44199_M_IKNB.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 0,
+      "kategorien": [
+        {
+          "id": 10170,
+          "kuerzel": "IKTS",
+          "bezeichnung": "Interdisziplinäres Kontextstudium (IKTS)",
+          "kreditpunkte": 2
+        }
+      ]
+    },
+    {
+      "id": 38891,
+      "kuerzel": "M_WE1",
+      "bezeichnung": "Web Engineering 1",
+      "url": "allModules/38891_M_WE1.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 3,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 38945,
+      "kuerzel": "M_WE2",
+      "bezeichnung": "Web Engineering 2",
+      "url": "allModules/38945_M_WE2.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 4,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 65059,
+      "kuerzel": "M_WE3",
+      "bezeichnung": "Web Engineering 3",
+      "url": "allModules/65059_M_WE3.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 5,
+      "kategorien": [
+        {
+          "id": 10159,
+          "kuerzel": "DD-WE",
+          "bezeichnung": "Webengineering",
+          "kreditpunkte": 4
+        }
+      ]
+    },
+    {
+      "id": 55057,
+      "kuerzel": "M_Wiss",
+      "bezeichnung": "Wissenschaftliches Arbeiten",
+      "url": "allModules/55057_M_Wiss.json",
+      "typ": "Standard",
+      "istAbschlussArbeit": false,
+      "istPflichtmodul": false,
+      "semEmpfehlung": 7,
+      "kategorien": [
+        {
+          "id": 10162,
+          "kuerzel": "DD-üK",
+          "bezeichnung": "Überfachliche Kompetenzen",
+          "kreditpunkte": 4
+        }
+      ]
+    }
+  ]
+}

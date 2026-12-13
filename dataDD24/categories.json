@@ -1,0 +1,953 @@
+[
+  {
+    "id": "DD-BA",
+    "required_ects": 20,
+    "name": "Studien- und Bachelorarbeit",
+    "modules": [
+      {
+        "id": "BADD",
+        "name": "Bachelor-Arbeit Digital Design",
+        "url": "allModules/43718_M_BADD.json"
+      },
+      {
+        "id": "SADD",
+        "name": "Studienarbeit Digital Design",
+        "url": "allModules/43721_M_SADD.json"
+      }
+    ]
+  },
+  {
+    "id": "DD-EN",
+    "required_ects": 8,
+    "name": "Ethik und Nachhaltigkeit",
+    "modules": [
+      {
+        "id": "DD_NuE",
+        "name": "Nachhaltigkeit & Ethik",
+        "url": "allModules/57326_M_DD_NuE.json"
+      },
+      {
+        "id": "DD_TuG",
+        "name": "Technologie und Gesellschaft",
+        "url": "allModules/56749_M_DD_TuG.json"
+      }
+    ]
+  },
+  {
+    "id": "DD-IF",
+    "required_ects": 48,
+    "name": "Ideation und Facilitation",
+    "modules": [
+      {
+        "id": "Idea1",
+        "name": "Ideation 1 (Entwicklungsprozesse)",
+        "url": "allModules/43584_M_Idea1.json"
+      },
+      {
+        "id": "Idea2",
+        "name": "Ideation 2 (Produktmanagement)",
+        "url": "allModules/43594_M_Idea2.json"
+      },
+      {
+        "id": "Idea3",
+        "name": "Ideation 3 (Product Analytics)",
+        "url": "allModules/43606_M_Idea3.json"
+      },
+      {
+        "id": "PDLAB",
+        "name": "Produktdesign Lab",
+        "url": "allModules/65930_M_PDLAB.json"
+      },
+      {
+        "id": "PJDD1",
+        "name": "Projekt 1",
+        "url": "allModules/43572_M_PJDD1.json"
+      },
+      {
+        "id": "PJDD2",
+        "name": "Projekt 2",
+        "url": "allModules/57322_M_PJDD2.json"
+      },
+      {
+        "id": "PJDD3",
+        "name": "Projekt 3",
+        "url": "allModules/61079_M_PJDD3.json"
+      },
+      {
+        "id": "PJDD4",
+        "name": "Projekt 4",
+        "url": "allModules/43610_M_PJDD4.json"
+      },
+      {
+        "id": "PJDD5",
+        "name": "Anwendungsprojekt 5",
+        "url": "allModules/43618_M_PJDD5.json"
+      }
+    ]
+  },
+  {
+    "id": "DD-UCD",
+    "required_ects": 40,
+    "name": "User-Centered Design",
+    "modules": [
+      {
+        "id": "IVUCD",
+        "name": "Individuelle Vertiefungsarbeit User-Centered Design",
+        "url": "allModules/56645_M_IVUCD.json"
+      },
+      {
+        "id": "MuT",
+        "name": "Psychologische Grundlagen im Digital Design",
+        "url": "allModules/61009_M_MuT.json"
+      },
+      {
+        "id": "StatWiss",
+        "name": "Statistische & wissenschaftliche Grundlagen",
+        "url": "allModules/57332_M_StatWiss.json"
+      },
+      {
+        "id": "UCD1",
+        "name": "User-Centered Design 1 (Prototyping)",
+        "url": "allModules/43555_M_UCD1.json"
+      },
+      {
+        "id": "UCD2",
+        "name": "User-Centered Design 2 (User Research)",
+        "url": "allModules/61021_M_UCD2.json"
+      },
+      {
+        "id": "UCD3",
+        "name": "User-Centered Design 3 (Entwerfen und Evaluieren)",
+        "url": "allModules/57716_M_UCD3.json"
+      },
+      {
+        "id": "UCD4",
+        "name": "User-Centered Design 4 (UX im Unternehmen)",
+        "url": "allModules/43590_M_UCD4.json"
+      },
+      {
+        "id": "UCD5",
+        "name": "User-Centered Design 5 (Human-Centered AI)",
+        "url": "allModules/79945_M_UCD5.json"
+      },
+      {
+        "id": "UCD6",
+        "name": "User-Centered Design 6 (Persuasive Computing)",
+        "url": "allModules/43614_M_UCD6.json"
+      },
+      {
+        "id": "VD1",
+        "name": "Visuelles Design 1",
+        "url": "allModules/43560_M_VD1.json"
+      },
+      {
+        "id": "VD2",
+        "name": "Visuelles Design 2",
+        "url": "allModules/43568_M_VD2.json"
+      }
+    ]
+  },
+  {
+    "id": "DD-VB",
+    "required_ects": 16,
+    "name": "Vertiefungsbereich",
+    "modules": [
+      {
+        "id": "AADL",
+        "name": "Applied AI with Deep Learning",
+        "url": "allModules/57207_M_AADL.json"
+      },
+      {
+        "id": "AJwn",
+        "name": "Auf Jobsuche, was nun?",
+        "url": "allModules/57128_M_AJwn.json"
+      },
+      {
+        "id": "IME",
+        "name": "Integrale Markenentwicklung",
+        "url": "allModules/65946_M_IME.json"
+      },
+      {
+        "id": "MASAL",
+        "name": "Marketing und Sales",
+        "url": "allModules/61424_M_MASAL.json"
+      },
+      {
+        "id": "PAI",
+        "name": "Prototyping mit AI",
+        "url": "allModules/65950_M_PAI.json"
+      },
+      {
+        "id": "PWWD",
+        "name": "Praxiswoche Webdesign",
+        "url": "allModules/57180_M_PWWD.json"
+      }
+    ]
+  },
+  {
+    "id": "DD-WE",
+    "required_ects": 36,
+    "name": "Webengineering",
+    "modules": [
+      {
+        "id": "DD_Ewick1",
+        "name": "Entwicklungsprojekt 1",
+        "url": "allModules/65139_M_DD_Ewick1.json"
+      },
+      {
+        "id": "DMOD",
+        "name": "Datenmodellierung",
+        "url": "allModules/79699_M_DMOD.json"
+      },
+      {
+        "id": "DSy",
+        "name": "Distributed Systems",
+        "url": "allModules/39054_M_DSy.json"
+      },
+      {
+        "id": "Dbs1",
+        "name": "Datenbanksysteme 1",
+        "url": "allModules/39093_M_Dbs1.json"
+      },
+      {
+        "id": "EPM2",
+        "name": "Entwicklungsprojekt 2 (Projektmanagement)",
+        "url": "allModules/65954_M_EPM2.json"
+      },
+      {
+        "id": "EP_DD",
+        "name": "Einführung in die Programmierung",
+        "url": "allModules/56137_M_EP_DD.json"
+      },
+      {
+        "id": "HoC",
+        "name": "Hands-on Chatbots",
+        "url": "allModules/61049_M_HoC.json"
+      },
+      {
+        "id": "IVWE",
+        "name": "Individuelle Vertiefungsarbeit Web Engineering",
+        "url": "allModules/55787_M_IVWE.json"
+      },
+      {
+        "id": "InfSem1",
+        "name": "Physical Computing",
+        "url": "allModules/45683_M_InfSem1.json"
+      },
+      {
+        "id": "OOP1",
+        "name": "Objektorientierte Programmierung 1",
+        "url": "allModules/43813_M_OOP1.json"
+      },
+      {
+        "id": "OOP2",
+        "name": "Objektorientierte Programmierung 2",
+        "url": "allModules/38910_M_OOP2.json"
+      },
+      {
+        "id": "ProgPy",
+        "name": "Programmieren mit Python",
+        "url": "allModules/57221_M_ProgPy.json"
+      },
+      {
+        "id": "SEP1",
+        "name": "SE Practices 1",
+        "url": "allModules/39203_M_SEP1.json"
+      },
+      {
+        "id": "SEP2",
+        "name": "SE Practices 2",
+        "url": "allModules/57233_M_SEP2.json"
+      },
+      {
+        "id": "SEProj",
+        "name": "SE Project",
+        "url": "allModules/43712_M_SEProj.json"
+      },
+      {
+        "id": "WE1",
+        "name": "Web Engineering 1",
+        "url": "allModules/38891_M_WE1.json"
+      },
+      {
+        "id": "WE2",
+        "name": "Web Engineering 2",
+        "url": "allModules/38945_M_WE2.json"
+      },
+      {
+        "id": "WE3",
+        "name": "Web Engineering 3",
+        "url": "allModules/65059_M_WE3.json"
+      }
+    ]
+  },
+  {
+    "id": "DD-üK",
+    "required_ects": 8,
+    "name": "Überfachliche Kompetenzen",
+    "modules": [
+      {
+        "id": "KomPr",
+        "name": "Kommunikation & Präsentation",
+        "url": "allModules/55069_M_KomPr.json"
+      },
+      {
+        "id": "KommIng2",
+        "name": "Kommunikation 2 für IngenieurInnen (Teamkommunikation)",
+        "url": "allModules/37397_M_KommIng2.json"
+      },
+      {
+        "id": "Wiss",
+        "name": "Wissenschaftliches Arbeiten",
+        "url": "allModules/55057_M_Wiss.json"
+      }
+    ]
+  },
+  {
+    "id": "IKTS",
+    "required_ects": 4,
+    "name": "Interdisziplinäres Kontextstudium (IKTS)",
+    "modules": [
+      {
+        "id": "IKAA",
+        "name": "Applied AI SG",
+        "url": "allModules/57381_M_IKAA.json"
+      },
+      {
+        "id": "IKAAp",
+        "name": "Applied AI SG (Projektarbeit)",
+        "url": "allModules/57378_M_IKAA_p.json"
+      },
+      {
+        "id": "IKAG",
+        "name": "Alternde Gesellschaften",
+        "url": "allModules/65371_M_IKAG.json"
+      },
+      {
+        "id": "IKAK",
+        "name": "Gesundes Altern mit Hilfe von künstlicher Intelligenz SG",
+        "url": "allModules/57384_M_IKAK.json"
+      },
+      {
+        "id": "IKAKp",
+        "name": "Gesundes Altern mit Hilfe von künstlicher Intelligenz SG (Projektarbeit)",
+        "url": "allModules/57387_M_IKAK_p.json"
+      },
+      {
+        "id": "IKBF",
+        "name": "Selbststeuerung im Beruf",
+        "url": "allModules/56707_M_IKBF.json"
+      },
+      {
+        "id": "IKBH",
+        "name": "Behavioral Design",
+        "url": "allModules/56919_M_IKBH.json"
+      },
+      {
+        "id": "IKBW",
+        "name": "Blickwechsel",
+        "url": "allModules/44040_M_IKBW.json"
+      },
+      {
+        "id": "IKCC",
+        "name": "Co-Creation und Inclusive Design Methoden",
+        "url": "allModules/56710_M_IKCC.json"
+      },
+      {
+        "id": "IKCCp",
+        "name": "Co-Creation und Inclusive Design Methoden (Projektarbeit)",
+        "url": "allModules/56713_M_IKCC_p.json"
+      },
+      {
+        "id": "IKCG",
+        "name": "Corporate Governance and Sustainability",
+        "url": "allModules/56716_M_IKCG.json"
+      },
+      {
+        "id": "IKDH",
+        "name": "Lernlabor «Digitalisieren Hands-on»",
+        "url": "allModules/44235_M_IKDH.json"
+      },
+      {
+        "id": "IKDHp",
+        "name": "Lernlabor «Digitalisieren Hands-on» (Projektarbeit)",
+        "url": "allModules/44232_M_IKDH_p.json"
+      },
+      {
+        "id": "IKDK",
+        "name": "Demokratie im Zeitalter von KI",
+        "url": "allModules/44043_M_IKDK.json"
+      },
+      {
+        "id": "IKDKp",
+        "name": "Demokratie im Zeitalter von KI (Projektarbeit)",
+        "url": "allModules/44046_M_IKDK_p.json"
+      },
+      {
+        "id": "IKDL",
+        "name": "Digitalisieren mit Low Code: Einen AI Chatbot selber bauen",
+        "url": "allModules/61146_M_IKDL.json"
+      },
+      {
+        "id": "IKDLp",
+        "name": "Digitalisieren mit Low Code: Einen AI Chatbot selber bauen (Projektarbeit)",
+        "url": "allModules/64989_M_IKDL_p.json"
+      },
+      {
+        "id": "IKDM_A",
+        "name": "Dream Team - Mentoringprogramm für die nächste Generation Teil A",
+        "url": "allModules/44241_M_IKDM_A.json"
+      },
+      {
+        "id": "IKDM_B",
+        "name": "Dream Team - Mentoringprogramm für die nächste Generation Teil B",
+        "url": "allModules/44244_M_IKDM_B.json"
+      },
+      {
+        "id": "IKEI",
+        "name": "Einsamkeit erforschen - wirtschaftliche, gesellschaftliche und private Dimensionen",
+        "url": "allModules/56720_M_IKEI.json"
+      },
+      {
+        "id": "IKEIp",
+        "name": "Einsamkeit erforschen - wirtschaftliche, gesellschaftliche und private Dimensionen (Projektarbeit)",
+        "url": "allModules/56731_M_IKEI_p.json"
+      },
+      {
+        "id": "IKEK",
+        "name": "Ethik & KI",
+        "url": "allModules/44049_M_IKEK.json"
+      },
+      {
+        "id": "IKEKp",
+        "name": "Ethik & KI (Projektarbeit)",
+        "url": "allModules/44052_M_IKEK_p.json"
+      },
+      {
+        "id": "IKFD",
+        "name": "Applied Frugal Design: Einfach gestalten, gesund leben",
+        "url": "allModules/56734_M_IKFD.json"
+      },
+      {
+        "id": "IKFDp",
+        "name": "Applied Frugal Design: Einfach gestalten, gesund leben (Projektarbeit)",
+        "url": "allModules/56737_M_IKFD_p.json"
+      },
+      {
+        "id": "IKFL",
+        "name": "Future Life Design: Successfully shaping your own life path",
+        "url": "allModules/56740_M_IKFL.json"
+      },
+      {
+        "id": "IKFLp",
+        "name": "Future Life Design: Successfully shaping your own life path (Projektarbeit)",
+        "url": "allModules/56743_M_IKFL_p.json"
+      },
+      {
+        "id": "IKGA",
+        "name": "Generative AI in der Planung",
+        "url": "allModules/64992_M_IKGA.json"
+      },
+      {
+        "id": "IKGAp",
+        "name": "Generative AI in der Planung (Projektarbeit)",
+        "url": "allModules/44214_M_IKGA_p.json"
+      },
+      {
+        "id": "IKGD",
+        "name": "Geheimnisse der Datensicherheit: Die CIA-Trias in der Praxis",
+        "url": "allModules/64956_M_IKGD.json"
+      },
+      {
+        "id": "IKGE",
+        "name": "Klimagerechte Stadt- und Gemeindeentwicklung",
+        "url": "allModules/44088_M_IKGE.json"
+      },
+      {
+        "id": "IKGEp",
+        "name": "Klimagerechte Stadt- und Gemeindeentwicklung (Projektarbeit)",
+        "url": "allModules/44091_M_IKGE_p.json"
+      },
+      {
+        "id": "IKGL",
+        "name": "Gesund leben und Langlebigkeit",
+        "url": "allModules/44061_M_IKGL.json"
+      },
+      {
+        "id": "IKGS",
+        "name": "Knowhow und Technologien für nachhaltige Entwicklung im globalen Süden",
+        "url": "allModules/65046_M_IKGS.json"
+      },
+      {
+        "id": "IKGSp",
+        "name": "Knowhow und Technologien für nachhaltige Entwicklung im globalen Süden (Projektarbeit)",
+        "url": "allModules/65180_M_IKGS_p.json"
+      },
+      {
+        "id": "IKIE",
+        "name": "Interdisziplinär entwickeln - gerüstet für die technikbasierte Arbeitswelt",
+        "url": "allModules/44079_M_IKIE.json"
+      },
+      {
+        "id": "IKII",
+        "name": "Ideen Inkubator Klimawende",
+        "url": "allModules/44073_M_IKII.json"
+      },
+      {
+        "id": "IKIIp",
+        "name": "Ideen Inkubator Klimawende (Projektarbeit)",
+        "url": "allModules/44076_M_IKII_p.json"
+      },
+      {
+        "id": "IKIS",
+        "name": "International Summer School for Sustainability",
+        "url": "allModules/65049_M_IKIS.json"
+      },
+      {
+        "id": "IKISp",
+        "name": "International Summer School for Sustainability (Projektarbeit)",
+        "url": "allModules/65386_M_IKIS_p.json"
+      },
+      {
+        "id": "IKKA",
+        "name": "Nachhaltigkeit und Klimaschutz angewandt",
+        "url": "allModules/44223_M_IKKA.json"
+      },
+      {
+        "id": "IKKK",
+        "name": "Kommunale Klimawende",
+        "url": "allModules/44184_M_IKKK.json"
+      },
+      {
+        "id": "IKKKp",
+        "name": "Kommunale Klimawende (Projektarbeit)",
+        "url": "allModules/44187_M_IKKK_p.json"
+      },
+      {
+        "id": "IKKL",
+        "name": "Circular Economy",
+        "url": "allModules/44094_M_IKKL.json"
+      },
+      {
+        "id": "IKKLp",
+        "name": "Circular Economy (Projektarbeit)",
+        "url": "allModules/44097_M_IKKL_p.json"
+      },
+      {
+        "id": "IKKP",
+        "name": "Klimakrise: Kann die Politik die Welt noch retten?",
+        "url": "allModules/61396_M_IKKP.json"
+      },
+      {
+        "id": "IKKPp",
+        "name": "Klimakrise: Kann die Politik die Welt noch retten? (Projektarbeit)",
+        "url": "allModules/61404_M_IKKP_p.json"
+      },
+      {
+        "id": "IKLD",
+        "name": "Future Life Design: Den eigenen Lebensweg erfolgreich gestalten",
+        "url": "allModules/56925_M_IKLD.json"
+      },
+      {
+        "id": "IKLDp",
+        "name": "Future Life Design: Den eigenen Lebensweg erfolgreich gestalten (Projektarbeit)",
+        "url": "allModules/65051_M_IKLD_p.json"
+      },
+      {
+        "id": "IKLE",
+        "name": "IZM-Projekt",
+        "url": "allModules/44082_M_IKLE.json"
+      },
+      {
+        "id": "IKLEp",
+        "name": "IZM-Projekt (Projektarbeit)",
+        "url": "allModules/44085_M_IKLE_p.json"
+      },
+      {
+        "id": "IKLF",
+        "name": "Lernfähigkeit und Gedächtnis",
+        "url": "allModules/64995_M_IKLF.json"
+      },
+      {
+        "id": "IKLK",
+        "name": "Lösungsorientierte Kommunikation für dynamische Arbeitswelten",
+        "url": "allModules/44103_M_IKLK.json"
+      },
+      {
+        "id": "IKME",
+        "name": "Messbar gesund",
+        "url": "allModules/44115_M_IKME.json"
+      },
+      {
+        "id": "IKMEp",
+        "name": "Messbar gesund (Projektarbeit)",
+        "url": "allModules/56875_M_IKME_p.json"
+      },
+      {
+        "id": "IKMI",
+        "name": "Medien- und Informationskompetenz in Zeiten von KI",
+        "url": "allModules/64983_M_IKMI.json"
+      },
+      {
+        "id": "IKMIp",
+        "name": "Medien- und Informationskompetenz in Zeiten von KI (Projektarbeit)",
+        "url": "allModules/44112_M_IKMI_p.json"
+      },
+      {
+        "id": "IKMO",
+        "name": "Gemeinden & Städte von morgen. So gelingt nachhaltige Gemeindeentwicklung",
+        "url": "allModules/44055_M_IKMO.json"
+      },
+      {
+        "id": "IKMOp",
+        "name": "Gemeinden & Städte von morgen. So gelingt nachhaltige Gemeindeentwicklung (Projektarbeit)",
+        "url": "allModules/65004_M_IKMO_p.json"
+      },
+      {
+        "id": "IKNB",
+        "name": "Wasser und Klima: Nachhaltige Wasserbewirtschaftung auf Gemeindeebene",
+        "url": "allModules/44199_M_IKNB.json"
+      },
+      {
+        "id": "IKNBp",
+        "name": "Wasser und Klima: Nachhaltige Wasserbewirtschaftung auf Gemeindeebene (Projektarbeit)",
+        "url": "allModules/57170_M_IKNB_p.json"
+      },
+      {
+        "id": "IKNE",
+        "name": "Nachhaltige Ernährung für Körper, Geist und Klima",
+        "url": "allModules/65054_M_IKNE.json"
+      },
+      {
+        "id": "IKNEp",
+        "name": "Nachhaltige Ernährung für Körper, Geist und Klima (Projektarbeit)",
+        "url": "allModules/56795_M_IKNE_p.json"
+      },
+      {
+        "id": "IKNG",
+        "name": "Neue Narrative für eine nachhaltige Gesellschaft",
+        "url": "allModules/65007_M_IKNG.json"
+      },
+      {
+        "id": "IKNGp",
+        "name": "Neue Narrative für eine nachhaltige Gesellschaft (Projektarbeit)",
+        "url": "allModules/65421_M_IKNG_p.json"
+      },
+      {
+        "id": "IKNK",
+        "name": "New Work & KI",
+        "url": "allModules/65013_M_IKNK.json"
+      },
+      {
+        "id": "IKNKp",
+        "name": "New Work & KI (Projektarbeit)",
+        "url": "allModules/65395_M_IKNK_p.json"
+      },
+      {
+        "id": "IKNN",
+        "name": "Hackathon zu \"Netto-null in Gebäuden und Verkehr\"",
+        "url": "allModules/44070_M_IKNN.json"
+      },
+      {
+        "id": "IKNP",
+        "name": "Nachhaltigkeit politisch umsetzen",
+        "url": "allModules/64974_M_IKNP.json"
+      },
+      {
+        "id": "IKNPp",
+        "name": "Nachhaltigkeit politisch umsetzen (Projektarbeit)",
+        "url": "allModules/64977_M_IKNP_p.json"
+      },
+      {
+        "id": "IKNW",
+        "name": "Die Nachhaltigkeitswoche: Eventfabrik und Zukunftsworkshops",
+        "url": "allModules/56802_M_IKNW.json"
+      },
+      {
+        "id": "IKNWp",
+        "name": "Die Nachhaltigkeitswoche: Eventfabrik und Zukunftsworkshops (Projektarbeit)",
+        "url": "allModules/57681_M_IKNW_p.json"
+      },
+      {
+        "id": "IKOR",
+        "name": "Öffentliche Ringvorlesung: Verantwortung heute - zwischen Verpflichtung und Ablehnung",
+        "url": "allModules/64959_M_IKOR.json"
+      },
+      {
+        "id": "IKORp",
+        "name": "Öffentliche Ringvorlesung: Verantwortung heute - zwischen Verpflichtung und Ablehnung (Projektarbeit)",
+        "url": "allModules/64962_M_IKOR_p.json"
+      },
+      {
+        "id": "IKOW",
+        "name": "Offgrid Wasser und Sonne: Hands on",
+        "url": "allModules/56805_M_IKOW.json"
+      },
+      {
+        "id": "IKOWp",
+        "name": "Offgrid Wasser und Sonne: Hands on (Projektarbeit)",
+        "url": "allModules/65019_M_IKOW_p.json"
+      },
+      {
+        "id": "IKPE",
+        "name": "Psychologisches Empowerment in Veränderungs- und Wandlungsprozessen",
+        "url": "allModules/65056_M_IKPE.json"
+      },
+      {
+        "id": "IKPH",
+        "name": "Prototyping für Startup-Ideen beim Hackathon",
+        "url": "allModules/65021_M_IKPH.json"
+      },
+      {
+        "id": "IKPI",
+        "name": "Projekte interdisziplinär weiterführen",
+        "url": "allModules/64856_M_IKPI.json"
+      },
+      {
+        "id": "IKPIp",
+        "name": "Projekte interdisziplinär weiterführen (Projektarbeit)",
+        "url": "allModules/64860_M_IKPI_p.json"
+      },
+      {
+        "id": "IKPS",
+        "name": "Prototyping für Startup-Ideen",
+        "url": "allModules/44133_M_IKPS.json"
+      },
+      {
+        "id": "IKPSp",
+        "name": "Prototyping für Startup-Ideen (Projektarbeit)",
+        "url": "allModules/44136_M_IKPS_p.json"
+      },
+      {
+        "id": "IKPSp_BU",
+        "name": "Prototyping für Startup-Ideen",
+        "url": "allModules/65246_M_IKPS_p_BU.json"
+      },
+      {
+        "id": "IKRE",
+        "name": "Resilienz: Schlüsselkompetenz für innere Stärke",
+        "url": "allModules/44142_M_IKRE.json"
+      },
+      {
+        "id": "IKSE",
+        "name": "Strategie-Entwicklung und -Umsetzung für NPOs",
+        "url": "allModules/64980_M_IKSE.json"
+      },
+      {
+        "id": "IKSH",
+        "name": "Social and Human Robotic",
+        "url": "allModules/44145_M_IKSH.json"
+      },
+      {
+        "id": "IKSI",
+        "name": "Serious Game zur Unterstützung der Transformation von Infrastruktursystemen",
+        "url": "allModules/64971_M_IKSI.json"
+      },
+      {
+        "id": "IKSM",
+        "name": "Strategisches Management von Naturgefahren",
+        "url": "allModules/44205_M_IKSM.json"
+      },
+      {
+        "id": "IKSMp",
+        "name": "Strategisches Management von Naturgefahren (Projektarbeit)",
+        "url": "allModules/44208_M_IKSM_p.json"
+      },
+      {
+        "id": "IKSO",
+        "name": "Serious Game zur Unterstützung der Transformation sozialer und wirtschaftlich orientierter Systeme",
+        "url": "allModules/43909_M_IKSO.json"
+      },
+      {
+        "id": "IKSR",
+        "name": "Strategisches Risikomanagement von Naturgefahren",
+        "url": "allModules/64950_M_IKSR.json"
+      },
+      {
+        "id": "IKSRp",
+        "name": "Strategisches Risikomanagement von Naturgefahren (Projektarbeit)",
+        "url": "allModules/64953_M_IKSR_p.json"
+      },
+      {
+        "id": "IKSS",
+        "name": "Ski-Nation Schweiz",
+        "url": "allModules/65023_M_IKSS.json"
+      },
+      {
+        "id": "IKSSp",
+        "name": "Ski-Nation Schweiz (Projektarbeit)",
+        "url": "allModules/44217_M_IKSS_p.json"
+      },
+      {
+        "id": "IKST",
+        "name": "Starkes Ich – Starkes Team",
+        "url": "allModules/57673_M_IKST.json"
+      },
+      {
+        "id": "IKSTp",
+        "name": "Starkes Ich – Starkes Team (Projektarbeit)",
+        "url": "allModules/65026_M_IKST_p.json"
+      },
+      {
+        "id": "IKSU",
+        "name": "Startup - Weg zur Gründung",
+        "url": "allModules/44253_M_IKSU.json"
+      },
+      {
+        "id": "IKSU_BU",
+        "name": "Startup - Weg zur Gründung Kopie",
+        "url": "allModules/65400_M_IKSU_BU.json"
+      },
+      {
+        "id": "IKSUp",
+        "name": "Startup - Weg zur Gründung (Projektarbeit)",
+        "url": "allModules/44256_M_IKSU_p.json"
+      },
+      {
+        "id": "IKSUp_BU",
+        "name": "Startup - Weg zur Gründung",
+        "url": "allModules/65231_M_IKSU_p_BU.json"
+      },
+      {
+        "id": "IKSW",
+        "name": "Stadt der kurzen Wege",
+        "url": "allModules/44148_M_IKSW.json"
+      },
+      {
+        "id": "IKSWp",
+        "name": "Stadt der kurzen Wege (Projektarbeit)",
+        "url": "allModules/65029_M_IKSW_p.json"
+      },
+      {
+        "id": "IKTE",
+        "name": "The Internet of Everything",
+        "url": "allModules/44340_M_IKTE.json"
+      },
+      {
+        "id": "IKTEp",
+        "name": "The Internet of Everything (Projektarbeit)",
+        "url": "allModules/44343_M_IKTE_p.json"
+      },
+      {
+        "id": "IKTR",
+        "name": "Teaming rocks! Zusammenarbeit verstehen & Selbstführung stärken",
+        "url": "allModules/64968_M_IKTR.json"
+      },
+      {
+        "id": "IKTSV2",
+        "name": "IKTS_Vorlage 2ECTS",
+        "url": "allModules/64967_M_IKTSV2.json"
+      },
+      {
+        "id": "IKTSV3",
+        "name": "IKTS_Vorlage 3ECTS",
+        "url": "allModules/43910_M_IKTSV3.json"
+      },
+      {
+        "id": "IKTSV4",
+        "name": "IKTS_Vorlage 4ECTS",
+        "url": "allModules/43911_M_IKTSV4.json"
+      },
+      {
+        "id": "IKUG",
+        "name": "Umwelt und Gesundheit",
+        "url": "allModules/44160_M_IKUG.json"
+      },
+      {
+        "id": "IKUGp",
+        "name": "Umwelt und Gesundheit (Projektarbeit)",
+        "url": "allModules/44163_M_IKUG_p.json"
+      },
+      {
+        "id": "IKVA",
+        "name": "Virtual Reality für gesundes Leben und Altern",
+        "url": "allModules/44172_M_IKVA.json"
+      },
+      {
+        "id": "IKVA_BU",
+        "name": "Virtual Reality für gesundes Leben und Altern",
+        "url": "allModules/65409_M_IKVA_BU.json"
+      },
+      {
+        "id": "IKVAp",
+        "name": "Virtual Reality für gesundes Leben und Altern (Projektarbeit)",
+        "url": "allModules/65032_M_IKVA_p.json"
+      },
+      {
+        "id": "IKVAp_BU",
+        "name": "Virtual Reality für gesundes Leben und Altern",
+        "url": "allModules/65412_M_IKVA_p_BU.json"
+      },
+      {
+        "id": "IKVK",
+        "name": "Vielfalt, Chancengleichheit und Inklusion im KI-Zeitalter",
+        "url": "allModules/65035_M_IKVK.json"
+      },
+      {
+        "id": "IKVKp",
+        "name": "Vielfalt, Chancengleichheit und Inklusion im KI-Zeitalter (Projektarbeit)",
+        "url": "allModules/65038_M_IKVK_p.json"
+      },
+      {
+        "id": "IKVR",
+        "name": "Virtual Reality für Klima und Energie",
+        "url": "allModules/65043_M_IKVR.json"
+      },
+      {
+        "id": "IKVRp",
+        "name": "Virtual Reality für Klima und Energie (Projektarbeit)",
+        "url": "allModules/44181_M_IKVR_p.json"
+      },
+      {
+        "id": "IKVRp_BU",
+        "name": "Virtual Reality für Klima und Energie Kopie",
+        "url": "allModules/65295_M_IKVR_p_BU.json"
+      },
+      {
+        "id": "IKVW",
+        "name": "Verantwortungsvoll Wirtschaften: Unternehmen auf dem Prüfstand",
+        "url": "allModules/64944_M_IKVW.json"
+      },
+      {
+        "id": "IKVWp",
+        "name": "Verantwortungsvoll Wirtschaften: Unternehmen auf dem Prüfstand (Projektarbeit)",
+        "url": "allModules/64947_M_IKVW_p.json"
+      },
+      {
+        "id": "idks.IKAI",
+        "name": "Artificial Intelligence",
+        "url": "allModules/78662_M_idks.IKAI.json"
+      },
+      {
+        "id": "idks.IKBD",
+        "name": "My Data - Big Data",
+        "url": "allModules/57372_M_idks.IKBD.json"
+      },
+      {
+        "id": "idks.IKBW",
+        "name": "Blickwechsel",
+        "url": "allModules/57357_M_idks.IKBW.json"
+      },
+      {
+        "id": "idks.IKCC",
+        "name": "Creative Capability",
+        "url": "allModules/57443_M_idks.IKCC.json"
+      },
+      {
+        "id": "idks.IKMO",
+        "name": "Enkeltauglich?! - Gemeinde und Städte im Morgenland",
+        "url": "allModules/57448_M_idks.IKMO.json"
+      },
+      {
+        "id": "idks.IKSH",
+        "name": "Social and Human Robotic SG",
+        "url": "allModules/57354_M_idks.IKSH.json"
+      },
+      {
+        "id": "idks.IKVR",
+        "name": "Virtual and Augmented Reality",
+        "url": "allModules/57360_M_idks.IKVR.json"
+      }
+    ]
+  }
+]

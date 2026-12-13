@@ -12,8 +12,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "Inf",
-      "RA"
+      "DD-VB"
     ]
   },
   {
@@ -56,16 +55,29 @@
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
-    "categoriesForColoring": [
-      "Inf",
-      "RA"
-    ]
+    "categoriesForColoring": []
   },
   {
     "id": "AJwn",
     "name": "Auf Jobsuche, was nun?",
-    "url": "allModules/61186_M_AJwn.json",
-    "ects": 3,
+    "url": "allModules/57128_M_AJwn.json",
+    "ects": 2,
+    "isDeactivated": true,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-VB"
+    ]
+  },
+  {
+    "id": "AT",
+    "name": "Antriebstechnik",
+    "url": "allModules/57612_M_AT.json",
+    "ects": 4,
     "isDeactivated": false,
     "term": "HS",
     "recommendedModuleIds": [],
@@ -74,8 +86,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "E-et"
     ]
   },
   {
@@ -103,6 +114,45 @@
     ]
   },
   {
+    "id": "AmFunk1",
+    "name": "Amateurfunk-Praktikum 1",
+    "url": "allModules/32583_M_AmFunk1.json",
+    "ects": 2,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [
+      "AmFunk2"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "AmFunk2",
+    "name": "Amateurfunk-Praktikum 2",
+    "url": "allModules/32587_M_AmFunk2.json",
+    "ects": 2,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "AmFunk1",
+      "ELT1"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
     "id": "An1I",
     "name": "Analysis 1 für Informatik",
     "url": "allModules/28151_M_An1I.json",
@@ -126,6 +176,55 @@
     ]
   },
   {
+    "id": "An1aE",
+    "name": "Analysis 1a für Elektrotechnik",
+    "url": "allModules/25634_M_An1aE.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [
+      "An1bE",
+      "An2aE",
+      "FuVar",
+      "IntTra",
+      "KomFou1",
+      "RegT1"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-m"
+    ]
+  },
+  {
+    "id": "An1bE",
+    "name": "Analysis 1b für Elektrotechnik",
+    "url": "allModules/25648_M_An1bE.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [
+      "An1aE"
+    ],
+    "dependentModuleIds": [
+      "An2aE",
+      "FuVar",
+      "IntTra",
+      "KomFou1",
+      "RegT1"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-m"
+    ]
+  },
+  {
     "id": "An2I",
     "name": "Analysis 2 für Informatik",
     "url": "allModules/28156_M_An2I.json",
@@ -146,6 +245,78 @@
     "isMandatory": false,
     "categoriesForColoring": [
       "MaPh"
+    ]
+  },
+  {
+    "id": "An2aE",
+    "name": "Analysis 2a für Elektrotechnik",
+    "url": "allModules/25652_M_An2aE.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "An1aE",
+      "An1bE",
+      "LinAlg"
+    ],
+    "dependentModuleIds": [
+      "An2bE",
+      "FuVar",
+      "IntTra",
+      "RegT1",
+      "WrStat"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-m"
+    ]
+  },
+  {
+    "id": "An2bE",
+    "name": "Analysis 2b für Elektrotechnik",
+    "url": "allModules/25657_M_An2bE.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "An2aE",
+      "LinAlg"
+    ],
+    "dependentModuleIds": [
+      "FuVar",
+      "IntTra",
+      "RegT1",
+      "WrStat"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-m"
+    ]
+  },
+  {
+    "id": "AnME",
+    "name": "Analog Microelectronics",
+    "url": "allModules/56474_M_AnME.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "Elo1",
+      "Elo2"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-a",
+      "E-et"
     ]
   },
   {
@@ -190,6 +361,25 @@
     ]
   },
   {
+    "id": "AutoMI",
+    "name": "Automation",
+    "url": "allModules/44314_M_AutoMI.json",
+    "ects": 5,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [
+      "EmbMec",
+      "IndMtronik"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": "AutoT1",
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et"
+    ]
+  },
+  {
     "id": "AutoSpr",
     "name": "Automaten und Sprachen",
     "url": "allModules/24404_M_AutoSpr.json",
@@ -207,6 +397,42 @@
     "categoriesForColoring": [
       "Inf",
       "RA"
+    ]
+  },
+  {
+    "id": "BADD",
+    "name": "Bachelor-Arbeit Digital Design",
+    "url": "allModules/43718_M_BADD.json",
+    "ects": 12,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "SADD"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-BA"
+    ]
+  },
+  {
+    "id": "BAE",
+    "name": "Bachelor-Arbeit Elektrotechnik",
+    "url": "allModules/24003_M_BAE.json",
+    "ects": 12,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "SAE"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-BA"
     ]
   },
   {
@@ -307,9 +533,7 @@
     "successorModuleId": "WI2",
     "predecessorModuleId": null,
     "isMandatory": false,
-    "categoriesForColoring": [
-      "gwr"
-    ]
+    "categoriesForColoring": []
   },
   {
     "id": "BuRe1",
@@ -325,9 +549,7 @@
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
-    "categoriesForColoring": [
-      "gwr"
-    ]
+    "categoriesForColoring": []
   },
   {
     "id": "BuRe2a",
@@ -343,9 +565,7 @@
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
-    "categoriesForColoring": [
-      "gwr"
-    ]
+    "categoriesForColoring": []
   },
   {
     "id": "CN1",
@@ -369,8 +589,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "Inf",
-      "RA"
+      "E-et"
     ]
   },
   {
@@ -393,8 +612,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "E-et"
     ]
   },
   {
@@ -578,14 +796,20 @@
     "ects": 3,
     "isDeactivated": false,
     "term": "FS",
-    "recommendedModuleIds": [],
+    "recommendedModuleIds": [
+      "DigT",
+      "ProgC"
+    ],
     "dependentModuleIds": [
       "ComEng2"
     ],
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
-    "categoriesForColoring": []
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
   },
   {
     "id": "ComEng2",
@@ -603,7 +827,10 @@
     "successorModuleId": null,
     "predecessorModuleId": "CompT2",
     "isMandatory": false,
-    "categoriesForColoring": []
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
   },
   {
     "id": "ComGra",
@@ -672,8 +899,55 @@
     "predecessorModuleId": "InfSi1",
     "isMandatory": false,
     "categoriesForColoring": [
-      "Inf",
-      "RA"
+      "E-et"
+    ]
+  },
+  {
+    "id": "DD_Ewick1",
+    "name": "Entwicklungsprojekt 1",
+    "url": "allModules/65139_M_DD_Ewick1.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-WE"
+    ]
+  },
+  {
+    "id": "DD_NuE",
+    "name": "Nachhaltigkeit & Ethik",
+    "url": "allModules/57326_M_DD_NuE.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-EN"
+    ]
+  },
+  {
+    "id": "DD_TuG",
+    "name": "Technologie und Gesellschaft",
+    "url": "allModules/56749_M_DD_TuG.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": null,
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-EN"
     ]
   },
   {
@@ -691,8 +965,8 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "E-a",
+      "E-et"
     ]
   },
   {
@@ -728,7 +1002,9 @@
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
-    "categoriesForColoring": []
+    "categoriesForColoring": [
+      "DD-WE"
+    ]
   },
   {
     "id": "DSy",
@@ -748,8 +1024,7 @@
     "predecessorModuleId": "DS1",
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "DD-WE"
     ]
   },
   {
@@ -767,8 +1042,7 @@
     "predecessorModuleId": "InfSys",
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "E-et"
     ]
   },
   {
@@ -807,8 +1081,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "Inf",
-      "RA"
+      "DD-WE"
     ]
   },
   {
@@ -823,9 +1096,7 @@
     "successorModuleId": null,
     "predecessorModuleId": "WI1",
     "isMandatory": false,
-    "categoriesForColoring": [
-      "gwr"
-    ]
+    "categoriesForColoring": []
   },
   {
     "id": "DigCod",
@@ -851,12 +1122,478 @@
     "ects": 3,
     "isDeactivated": false,
     "term": "FS",
+    "recommendedModuleIds": [
+      "DigT"
+    ],
+    "dependentModuleIds": [
+      "DigME"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "DigME",
+    "name": "Digital Microelectronics",
+    "url": "allModules/40697_M_DigME.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [
+      "DigDes",
+      "DigT"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-a",
+      "E-et"
+    ]
+  },
+  {
+    "id": "DigSig1",
+    "name": "Digital Signal Processing 1",
+    "url": "allModules/21891_M_DigSig1.json",
+    "ects": 4,
+    "isDeactivated": true,
+    "term": "HS",
     "recommendedModuleIds": [],
     "dependentModuleIds": [],
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
-    "categoriesForColoring": []
+    "categoriesForColoring": [
+      "E-a",
+      "E-et"
+    ]
+  },
+  {
+    "id": "DigSig1Engl",
+    "name": "Digital Signal Processing 1",
+    "url": "allModules/28177_M_DigSig1Engl.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-a",
+      "E-et"
+    ]
+  },
+  {
+    "id": "DigSig2",
+    "name": "Digital Signal Processing 2",
+    "url": "allModules/21897_M_DigSig2.json",
+    "ects": 4,
+    "isDeactivated": true,
+    "term": "FS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-a",
+      "E-et"
+    ]
+  },
+  {
+    "id": "DigSig2Engl",
+    "name": "Digital Signal Processing 2",
+    "url": "allModules/28167_M_DigSig2Engl.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-a",
+      "E-et"
+    ]
+  },
+  {
+    "id": "DigT",
+    "name": "Digitaltechnik",
+    "url": "allModules/40874_M_DigT.json",
+    "ects": 3,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [
+      "ComEng1",
+      "DigDes",
+      "DigME",
+      "Sens1"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "ELT1",
+    "name": "Elektrotechnik 1",
+    "url": "allModules/25998_M_ELT1.json",
+    "ects": 3,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [
+      "AmFunk2",
+      "ELT2",
+      "EP2",
+      "ElMasch",
+      "Elo1",
+      "LeistEl",
+      "RegT1",
+      "WS_DST"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "ELT2",
+    "name": "Elektrotechnik 2",
+    "url": "allModules/26002_M_ELT2.json",
+    "ects": 3,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "ELT1"
+    ],
+    "dependentModuleIds": [
+      "ELT3",
+      "ElMasch",
+      "Elo1",
+      "Elo2",
+      "LeistEl",
+      "RegT1",
+      "WS_DST"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "ELT3",
+    "name": "Elektrotechnik 3",
+    "url": "allModules/26006_M_ELT3.json",
+    "ects": 3,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [
+      "ELT2"
+    ],
+    "dependentModuleIds": [
+      "ELT4",
+      "WsComm1Engl",
+      "WsComm2Engl"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "ELT4",
+    "name": "Elektrotechnik 4",
+    "url": "allModules/26011_M_ELT4.json",
+    "ects": 3,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "ELT3"
+    ],
+    "dependentModuleIds": [
+      "PCBEMV",
+      "WsComm1Engl",
+      "WsComm2Engl"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "EP1",
+    "name": "Elektro-Praktikum 1",
+    "url": "allModules/11180_M_EP1.json",
+    "ects": 2,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "EP2",
+    "name": "Elektro-Praktikum 2",
+    "url": "allModules/11183_M_EP2.json",
+    "ects": 2,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "ELT1"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "EPM2",
+    "name": "Entwicklungsprojekt 2 (Projektmanagement)",
+    "url": "allModules/65954_M_EPM2.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-WE"
+    ]
+  },
+  {
+    "id": "EP_DD",
+    "name": "Einführung in die Programmierung",
+    "url": "allModules/56137_M_EP_DD.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-WE"
+    ]
+  },
+  {
+    "id": "ElChem",
+    "name": "Elektrochemie",
+    "url": "allModules/28744_M_ElChem.json",
+    "ects": 2,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-n"
+    ]
+  },
+  {
+    "id": "ElMag",
+    "name": "Angewandter Elektromagnetismus: Felder und Wellen",
+    "url": "allModules/23539_M_ElMag.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "both",
+    "recommendedModuleIds": [
+      "ElMasch",
+      "WS_DST"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-a",
+      "E-et"
+    ]
+  },
+  {
+    "id": "ElMasch",
+    "name": "Elektrische Maschinen (E)",
+    "url": "allModules/11125_M_ElMasch.json",
+    "ects": 3,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "ELT1",
+      "ELT2"
+    ],
+    "dependentModuleIds": [
+      "ElMag",
+      "EnSys",
+      "LeistEl"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "ElSolT",
+    "name": "Electrical Solar Technology",
+    "url": "allModules/45627_M_ElSolT.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "GZE"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et"
+    ]
+  },
+  {
+    "id": "Elo1",
+    "name": "Elektronik 1",
+    "url": "allModules/11201_M_Elo1.json",
+    "ects": 3,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [
+      "ELT1",
+      "ELT2"
+    ],
+    "dependentModuleIds": [
+      "AnME",
+      "Sens1"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "Elo2",
+    "name": "Elektronik 2",
+    "url": "allModules/11202_M_Elo2.json",
+    "ects": 3,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "ELT2"
+    ],
+    "dependentModuleIds": [
+      "AnME",
+      "Sens1"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "EmbMec",
+    "name": "Embedded Mechatronics",
+    "url": "allModules/44331_M_EmbMec.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "AutoMI",
+      "ProgC",
+      "ProgCPP"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et"
+    ]
+  },
+  {
+    "id": "EmbSW1",
+    "name": "Embedded Software Engineering 1",
+    "url": "allModules/28358_M_EmbSW1.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [
+      "EmbSW2"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-a",
+      "E-et"
+    ]
+  },
+  {
+    "id": "EmbSW2",
+    "name": "Embedded Software Engineering 2",
+    "url": "allModules/28362_M_EmbSW2.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "EmbSW1"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-a",
+      "E-et"
+    ]
   },
   {
     "id": "EmbSys1",
@@ -875,8 +1612,8 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "E-a",
+      "E-et"
     ]
   },
   {
@@ -894,8 +1631,28 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "E-a",
+      "E-et"
+    ]
+  },
+  {
+    "id": "EnSys",
+    "name": "Energiesysteme",
+    "url": "allModules/22073_M_EnSys.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "ElMasch",
+      "WS_DST"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-a",
+      "E-et"
     ]
   },
   {
@@ -910,9 +1667,7 @@
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
-    "categoriesForColoring": [
-      "KomEng"
-    ]
+    "categoriesForColoring": []
   },
   {
     "id": "EnglScience",
@@ -926,9 +1681,7 @@
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
-    "categoriesForColoring": [
-      "KomEng"
-    ]
+    "categoriesForColoring": []
   },
   {
     "id": "ExEv",
@@ -958,9 +1711,7 @@
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
-    "categoriesForColoring": [
-      "KomEng"
-    ]
+    "categoriesForColoring": []
   },
   {
     "id": "FP",
@@ -1022,13 +1773,22 @@
     "ects": 4,
     "isDeactivated": false,
     "term": "FS",
-    "recommendedModuleIds": [],
-    "dependentModuleIds": [],
+    "recommendedModuleIds": [
+      "An1aE",
+      "An1bE",
+      "An2aE",
+      "An2bE",
+      "LinAlg"
+    ],
+    "dependentModuleIds": [
+      "RegT3"
+    ],
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "MaPh"
+      "E-et",
+      "E-m"
     ]
   },
   {
@@ -1048,6 +1808,62 @@
     "categoriesForColoring": [
       "Inf",
       "RA"
+    ]
+  },
+  {
+    "id": "GZE",
+    "name": "Grundzüge Energietechnik",
+    "url": "allModules/26080_M_GZE.json",
+    "ects": 3,
+    "isDeactivated": true,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "Ph1Mech"
+    ],
+    "dependentModuleIds": [
+      "ElSolT"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et"
+    ]
+  },
+  {
+    "id": "GZET",
+    "name": "Grundzüge Energietechnik",
+    "url": "allModules/60948_M_GZET.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "Ph1Mech"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et"
+    ]
+  },
+  {
+    "id": "GZEU",
+    "name": "Grundzüge EEU (M-I)",
+    "url": "allModules/43912_M_GZEU.json",
+    "ects": 2,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "Ph2HAT"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et"
     ]
   },
   {
@@ -1091,6 +1907,27 @@
     ]
   },
   {
+    "id": "HlPhys",
+    "name": "Halbleiterphysik",
+    "url": "allModules/28739_M_HlPhys.json",
+    "ects": 2,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "Ph1Mech",
+      "Ph2HAT",
+      "Ph3SWO"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-n"
+    ]
+  },
+  {
     "id": "HoC",
     "name": "Hands-on Chatbots",
     "url": "allModules/61049_M_HoC.json",
@@ -1105,8 +1942,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "Inf",
-      "RA"
+      "DD-WE"
     ]
   },
   {
@@ -1142,7 +1978,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1158,7 +1994,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1174,7 +2010,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1190,7 +2026,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1206,7 +2042,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1238,7 +2074,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1254,7 +2090,7 @@
     "predecessorModuleId": "IKBD",
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1270,7 +2106,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1286,7 +2122,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1302,7 +2138,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1318,7 +2154,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1334,7 +2170,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1350,7 +2186,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1366,7 +2202,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1382,7 +2218,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1398,7 +2234,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1414,7 +2250,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1432,7 +2268,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1450,7 +2286,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1466,7 +2302,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1482,7 +2318,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1498,7 +2334,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1514,7 +2350,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1530,7 +2366,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1546,7 +2382,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1562,7 +2398,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1578,7 +2414,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1594,7 +2430,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1610,7 +2446,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1626,7 +2462,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1642,7 +2478,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1658,7 +2494,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1674,7 +2510,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1690,7 +2526,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1706,7 +2542,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1722,7 +2558,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1738,7 +2574,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1754,7 +2590,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1770,7 +2606,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1786,7 +2622,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1802,7 +2638,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1818,7 +2654,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1834,7 +2670,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1850,7 +2686,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1866,7 +2702,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1882,7 +2718,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1898,7 +2734,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1914,7 +2750,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1930,7 +2766,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1946,7 +2782,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1962,7 +2798,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1978,7 +2814,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -1994,7 +2830,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2010,7 +2846,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2026,7 +2862,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2042,7 +2878,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2058,7 +2894,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2074,7 +2910,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2090,7 +2926,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2106,7 +2942,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2122,7 +2958,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2138,7 +2974,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2154,7 +2990,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2170,7 +3006,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2186,7 +3022,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2202,7 +3038,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2218,7 +3054,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2234,7 +3070,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2250,7 +3086,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2266,7 +3102,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2282,7 +3118,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2298,7 +3134,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2314,7 +3150,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2330,7 +3166,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2346,7 +3182,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2362,7 +3198,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2378,7 +3214,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2394,7 +3230,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2410,7 +3246,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2426,7 +3262,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2442,7 +3278,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2458,7 +3294,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2474,7 +3310,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2490,7 +3326,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2506,7 +3342,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2522,7 +3358,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2538,7 +3374,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2554,7 +3390,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2570,7 +3406,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2586,7 +3422,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2602,7 +3438,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2618,7 +3454,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2634,7 +3470,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2650,7 +3486,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2666,7 +3502,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2682,7 +3518,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2698,7 +3534,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2714,7 +3550,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2730,7 +3566,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2746,7 +3582,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2762,7 +3598,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2778,7 +3614,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2794,7 +3630,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2810,7 +3646,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2826,7 +3662,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2842,7 +3678,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2858,7 +3694,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2874,7 +3710,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2890,7 +3726,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2906,7 +3742,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2922,7 +3758,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2938,7 +3774,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2954,7 +3790,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2970,7 +3806,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -2986,7 +3822,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -3002,7 +3838,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -3018,7 +3854,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -3034,7 +3870,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -3050,7 +3886,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -3066,7 +3902,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -3082,7 +3918,23 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
+    ]
+  },
+  {
+    "id": "IME",
+    "name": "Integrale Markenentwicklung",
+    "url": "allModules/65946_M_IME.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-VB"
     ]
   },
   {
@@ -3098,8 +3950,8 @@
     "predecessorModuleId": "DigPro1Engl",
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "E-a",
+      "E-et"
     ]
   },
   {
@@ -3115,8 +3967,98 @@
     "predecessorModuleId": "DigPro2Engl",
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "E-a",
+      "E-et"
+    ]
+  },
+  {
+    "id": "IVUCD",
+    "name": "Individuelle Vertiefungsarbeit User-Centered Design",
+    "url": "allModules/56645_M_IVUCD.json",
+    "ects": 4,
+    "isDeactivated": true,
+    "term": null,
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-UCD"
+    ]
+  },
+  {
+    "id": "IVWE",
+    "name": "Individuelle Vertiefungsarbeit Web Engineering",
+    "url": "allModules/55787_M_IVWE.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": null,
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-WE"
+    ]
+  },
+  {
+    "id": "Idea1",
+    "name": "Ideation 1 (Entwicklungsprozesse)",
+    "url": "allModules/43584_M_Idea1.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [
+      "Idea2",
+      "Idea3"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-IF"
+    ]
+  },
+  {
+    "id": "Idea2",
+    "name": "Ideation 2 (Produktmanagement)",
+    "url": "allModules/43594_M_Idea2.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [
+      "Idea1"
+    ],
+    "dependentModuleIds": [
+      "Idea3"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-IF"
+    ]
+  },
+  {
+    "id": "Idea3",
+    "name": "Ideation 3 (Product Analytics)",
+    "url": "allModules/43606_M_Idea3.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "Idea1",
+      "Idea2"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-IF"
     ]
   },
   {
@@ -3139,6 +4081,56 @@
     "categoriesForColoring": [
       "Auf",
       "Inf"
+    ]
+  },
+  {
+    "id": "IndMtronik",
+    "name": "Industrielle Mechatronik",
+    "url": "allModules/44614_M_IndMtronik.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "AutoMI"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": "Mtronik2",
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et"
+    ]
+  },
+  {
+    "id": "IndRob",
+    "name": "Industrielle Robotik",
+    "url": "allModules/44609_M_IndRob.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": "Rob",
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et"
+    ]
+  },
+  {
+    "id": "InfSem1",
+    "name": "Physical Computing",
+    "url": "allModules/45683_M_InfSem1.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-WE"
     ]
   },
   {
@@ -3195,15 +4187,22 @@
     "term": "HS",
     "recommendedModuleIds": [
       "An1I",
+      "An1aE",
+      "An1bE",
       "An2I",
+      "An2aE",
+      "An2bE",
       "KomFou1"
     ],
-    "dependentModuleIds": [],
+    "dependentModuleIds": [
+      "RegT2"
+    ],
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "MaPh"
+      "E-et",
+      "E-m"
     ]
   },
   {
@@ -3271,6 +4270,25 @@
     "categoriesForColoring": []
   },
   {
+    "id": "JavaC",
+    "name": "Java für C++ Programmierer",
+    "url": "allModules/26335_M_JavaC.json",
+    "ects": 3,
+    "isDeactivated": true,
+    "term": "HS",
+    "recommendedModuleIds": [
+      "ProgCPP"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
     "id": "KomFou1",
     "name": "Komplexe Zahlen und Fourierreihen",
     "url": "allModules/15546_M_KomFou1.json",
@@ -3279,16 +4297,37 @@
     "term": "FS",
     "recommendedModuleIds": [
       "An1I",
-      "DMI"
+      "An1aE",
+      "An1bE",
+      "DMI",
+      "LinAlg"
     ],
     "dependentModuleIds": [
-      "IntTra"
+      "IntTra",
+      "RegT1"
     ],
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "MaPh"
+      "E-et",
+      "E-m"
+    ]
+  },
+  {
+    "id": "KomPr",
+    "name": "Kommunikation & Präsentation",
+    "url": "allModules/55069_M_KomPr.json",
+    "ects": 2,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-üK"
     ]
   },
   {
@@ -3304,7 +4343,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "KomEng"
+      "DD-üK"
     ]
   },
   {
@@ -3321,6 +4360,67 @@
     "isMandatory": false,
     "categoriesForColoring": [
       "gwr"
+    ]
+  },
+  {
+    "id": "LeistEl",
+    "name": "Leistungselektronik",
+    "url": "allModules/30058_M_LeistEl.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [
+      "ELT1",
+      "ELT2",
+      "ElMasch",
+      "WS_DST"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": "LeistEl1",
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-a",
+      "E-et"
+    ]
+  },
+  {
+    "id": "LinAlg",
+    "name": "Lineare Algebra: Einführung",
+    "url": "allModules/10937_M_LinAlg.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [
+      "An2aE",
+      "An2bE",
+      "FuVar",
+      "KomFou1",
+      "RegT1"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-m"
+    ]
+  },
+  {
+    "id": "MASAL",
+    "name": "Marketing und Sales",
+    "url": "allModules/61424_M_MASAL.json",
+    "ects": 2,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-VB"
     ]
   },
   {
@@ -3357,8 +4457,8 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "E-a",
+      "E-et"
     ]
   },
   {
@@ -3391,7 +4491,8 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "MaPh"
+      "E-et",
+      "E-m"
     ]
   },
   {
@@ -3408,7 +4509,9 @@
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
-    "categoriesForColoring": []
+    "categoriesForColoring": [
+      "E-et"
+    ]
   },
   {
     "id": "MathSem2",
@@ -3424,7 +4527,9 @@
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
-    "categoriesForColoring": []
+    "categoriesForColoring": [
+      "E-et"
+    ]
   },
   {
     "id": "MsTe",
@@ -3449,6 +4554,38 @@
     ]
   },
   {
+    "id": "Mtronik1",
+    "name": "Mechatronik 1",
+    "url": "allModules/20897_M_Mtronik1.json",
+    "ects": 4,
+    "isDeactivated": true,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et"
+    ]
+  },
+  {
+    "id": "MuT",
+    "name": "Psychologische Grundlagen im Digital Design",
+    "url": "allModules/61009_M_MuT.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-UCD"
+    ]
+  },
+  {
     "id": "NIoSec",
     "name": "Network and IoT Security",
     "url": "allModules/42231_M_NIoSec.json",
@@ -3465,8 +4602,50 @@
     "predecessorModuleId": "NISec",
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "E-et"
+    ]
+  },
+  {
+    "id": "NaT1",
+    "name": "Nachrichtentechnik 1",
+    "url": "allModules/11174_M_NaT1.json",
+    "ects": 3,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [
+      "NaT2",
+      "WsComm1Engl",
+      "WsComm2Engl"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "NaT2",
+    "name": "Nachrichtentechnik 2",
+    "url": "allModules/15738_M_NaT2.json",
+    "ects": 3,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "NaT1"
+    ],
+    "dependentModuleIds": [
+      "WsComm1Engl",
+      "WsComm2Engl"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
     ]
   },
   {
@@ -3532,8 +4711,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "Inf",
-      "RA"
+      "DD-WE"
     ]
   },
   {
@@ -3564,8 +4742,57 @@
     "predecessorModuleId": "AD1",
     "isMandatory": false,
     "categoriesForColoring": [
-      "Inf",
-      "RA"
+      "DD-WE"
+    ]
+  },
+  {
+    "id": "PAI",
+    "name": "Prototyping mit AI",
+    "url": "allModules/65950_M_PAI.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-VB"
+    ]
+  },
+  {
+    "id": "PCBEMV",
+    "name": "PCB-Design und EMV",
+    "url": "allModules/64833_M_PCBEMV.json",
+    "ects": 3,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [
+      "ELT4"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-g"
+    ]
+  },
+  {
+    "id": "PDLAB",
+    "name": "Produktdesign Lab",
+    "url": "allModules/65930_M_PDLAB.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-IF"
     ]
   },
   {
@@ -3583,8 +4810,105 @@
     "predecessorModuleId": "APF",
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "E-et"
+    ]
+  },
+  {
+    "id": "PJDD1",
+    "name": "Projekt 1",
+    "url": "allModules/43572_M_PJDD1.json",
+    "ects": 6,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [
+      "PJDD2",
+      "PJDD3",
+      "PJDD4"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-IF"
+    ]
+  },
+  {
+    "id": "PJDD2",
+    "name": "Projekt 2",
+    "url": "allModules/57322_M_PJDD2.json",
+    "ects": 6,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [
+      "PJDD1"
+    ],
+    "dependentModuleIds": [
+      "PJDD3",
+      "PJDD4"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-IF"
+    ]
+  },
+  {
+    "id": "PJDD3",
+    "name": "Projekt 3",
+    "url": "allModules/61079_M_PJDD3.json",
+    "ects": 6,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "PJDD1",
+      "PJDD2"
+    ],
+    "dependentModuleIds": [
+      "PJDD4"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-IF"
+    ]
+  },
+  {
+    "id": "PJDD4",
+    "name": "Projekt 4",
+    "url": "allModules/43610_M_PJDD4.json",
+    "ects": 6,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [
+      "PJDD1",
+      "PJDD2",
+      "PJDD3"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-IF"
+    ]
+  },
+  {
+    "id": "PJDD5",
+    "name": "Anwendungsprojekt 5",
+    "url": "allModules/43618_M_PJDD5.json",
+    "ects": 6,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-IF"
     ]
   },
   {
@@ -3607,6 +4931,25 @@
     ]
   },
   {
+    "id": "PMSW_Eng",
+    "name": "Projektmanagement und Software Engineering",
+    "url": "allModules/28382_M_PMSW_Eng.json",
+    "ects": 3,
+    "isDeactivated": true,
+    "term": "HS",
+    "recommendedModuleIds": [
+      "ProgCPP"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
     "id": "PWWD",
     "name": "Praxiswoche Webdesign",
     "url": "allModules/57180_M_PWWD.json",
@@ -3619,8 +4962,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "DD-VB"
     ]
   },
   {
@@ -3640,8 +4982,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "E-et"
     ]
   },
   {
@@ -3653,15 +4994,20 @@
     "term": "HS",
     "recommendedModuleIds": [],
     "dependentModuleIds": [
+      "GZE",
+      "GZET",
+      "HlPhys",
       "NwP",
       "Ph2HAT",
-      "Ph3SWO"
+      "Ph3SWO",
+      "PhysPE"
     ],
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "MaPh"
+      "E-et",
+      "E-n"
     ]
   },
   {
@@ -3674,12 +5020,17 @@
     "recommendedModuleIds": [
       "Ph1Mech"
     ],
-    "dependentModuleIds": [],
+    "dependentModuleIds": [
+      "GZEU",
+      "HlPhys",
+      "PhysPE"
+    ],
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "MaPh"
+      "E-et",
+      "E-n"
     ]
   },
   {
@@ -3692,12 +5043,16 @@
     "recommendedModuleIds": [
       "Ph1Mech"
     ],
-    "dependentModuleIds": [],
+    "dependentModuleIds": [
+      "HlPhys",
+      "PhysPE"
+    ],
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "MaPh"
+      "E-et",
+      "E-n"
     ]
   },
   {
@@ -3717,6 +5072,27 @@
     "isMandatory": false,
     "categoriesForColoring": [
       "MaPh"
+    ]
+  },
+  {
+    "id": "PhysPE",
+    "name": "Physikpraktikum (Elektrotechnik)",
+    "url": "allModules/30030_M_PhysPE.json",
+    "ects": 2,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "Ph1Mech",
+      "Ph2HAT",
+      "Ph3SWO"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": "PhysP",
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-n"
     ]
   },
   {
@@ -3757,7 +5133,69 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "gwr"
+      "E-et"
+    ]
+  },
+  {
+    "id": "ProgC",
+    "name": "Programmieren in C",
+    "url": "allModules/28366_M_ProgC.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [
+      "ComEng1",
+      "EmbMec",
+      "ProgCPP"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "ProgCPP",
+    "name": "Programmieren in C++",
+    "url": "allModules/65452_M_ProgCPP.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "ProgC"
+    ],
+    "dependentModuleIds": [
+      "EmbMec",
+      "JavaC",
+      "PMSW_Eng",
+      "SOAD",
+      "SW_Eng"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "ProgPy",
+    "name": "Programmieren mit Python",
+    "url": "allModules/57221_M_ProgPy.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-WE"
     ]
   },
   {
@@ -3772,7 +5210,10 @@
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
-    "categoriesForColoring": []
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
   },
   {
     "id": "RKI",
@@ -3791,6 +5232,99 @@
     ]
   },
   {
+    "id": "RegT1",
+    "name": "Regelungstechnik 1",
+    "url": "allModules/11192_M_RegT1.json",
+    "ects": 3,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [
+      "An1aE",
+      "An1bE",
+      "An2aE",
+      "An2bE",
+      "ELT1",
+      "ELT2",
+      "KomFou1",
+      "LinAlg"
+    ],
+    "dependentModuleIds": [
+      "RegT2"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "RegT2",
+    "name": "Regelungstechnik 2",
+    "url": "allModules/11194_M_RegT2.json",
+    "ects": 3,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "IntTra",
+      "RegT1",
+      "SigSys1"
+    ],
+    "dependentModuleIds": [
+      "RegT3"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "RegT3",
+    "name": "Regelungstechnik 3",
+    "url": "allModules/22107_M_RegT3.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [
+      "FuVar",
+      "RegT2",
+      "SigSys2"
+    ],
+    "dependentModuleIds": [
+      "RegT4"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-a",
+      "E-et"
+    ]
+  },
+  {
+    "id": "RegT4",
+    "name": "Regelungstechnik 4",
+    "url": "allModules/22113_M_RegT4.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "RegT3"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-a",
+      "E-et"
+    ]
+  },
+  {
     "id": "RheKI",
     "name": "Rhetorische Kommunikation für IngenieurInnen",
     "url": "allModules/31909_M_RheKI.json",
@@ -3802,9 +5336,7 @@
     "successorModuleId": null,
     "predecessorModuleId": "RKI",
     "isMandatory": false,
-    "categoriesForColoring": [
-      "KomEng"
-    ]
+    "categoriesForColoring": []
   },
   {
     "id": "RheKoI",
@@ -3818,8 +5350,43 @@
     "successorModuleId": null,
     "predecessorModuleId": "RheKI",
     "isMandatory": false,
+    "categoriesForColoring": []
+  },
+  {
+    "id": "SADD",
+    "name": "Studienarbeit Digital Design",
+    "url": "allModules/43721_M_SADD.json",
+    "ects": 8,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [
+      "BADD"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
     "categoriesForColoring": [
-      "KomEng"
+      "DD-BA"
+    ]
+  },
+  {
+    "id": "SAE",
+    "name": "Studienarbeit Elektrotechnik",
+    "url": "allModules/24006_M_SAE.json",
+    "ects": 8,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [
+      "BAE"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-a",
+      "E-et"
     ]
   },
   {
@@ -3909,8 +5476,7 @@
     "predecessorModuleId": "SE1",
     "isMandatory": true,
     "categoriesForColoring": [
-      "EP",
-      "Inf"
+      "DD-WE"
     ]
   },
   {
@@ -3928,8 +5494,7 @@
     "predecessorModuleId": "SE2",
     "isMandatory": true,
     "categoriesForColoring": [
-      "EP",
-      "Inf"
+      "DD-WE"
     ]
   },
   {
@@ -3953,8 +5518,7 @@
     "predecessorModuleId": null,
     "isMandatory": true,
     "categoriesForColoring": [
-      "EP",
-      "Inf"
+      "DD-WE"
     ]
   },
   {
@@ -3975,6 +5539,25 @@
     ]
   },
   {
+    "id": "SOAD",
+    "name": "Software Architecture and Design",
+    "url": "allModules/65132_M_SOAD.json",
+    "ects": 3,
+    "isDeactivated": false,
+    "term": null,
+    "recommendedModuleIds": [
+      "ProgCPP"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": "OOAD",
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
     "id": "SPPRODUCTS",
     "name": "SP-Smart Products",
     "url": "allModules/35903_M_SPPRODUCTS.json",
@@ -3987,6 +5570,25 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": []
+  },
+  {
+    "id": "SW_Eng",
+    "name": "Software Engineering Fundamentals",
+    "url": "allModules/65118_M_SW_Eng.json",
+    "ects": 3,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [
+      "ProgCPP"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": "PMSW_Eng",
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
   },
   {
     "id": "SecSW",
@@ -4008,8 +5610,7 @@
     "predecessorModuleId": "InfSi3",
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "E-et"
     ]
   },
   {
@@ -4031,8 +5632,7 @@
     "predecessorModuleId": "SecSW",
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "E-et"
     ]
   },
   {
@@ -4047,8 +5647,48 @@
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
+    "categoriesForColoring": []
+  },
+  {
+    "id": "Sens1",
+    "name": "Sensorik 1",
+    "url": "allModules/25913_M_Sens1.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [
+      "DigT",
+      "Elo1",
+      "Elo2"
+    ],
+    "dependentModuleIds": [
+      "Sens2"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
     "categoriesForColoring": [
-      "KomEng"
+      "E-a",
+      "E-et"
+    ]
+  },
+  {
+    "id": "Sens2",
+    "name": "Sensorik 2",
+    "url": "allModules/25921_M_Sens2.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "Sens1"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-a",
+      "E-et"
     ]
   },
   {
@@ -4066,6 +5706,51 @@
     "categoriesForColoring": [
       "Auf",
       "Inf"
+    ]
+  },
+  {
+    "id": "SigSys1",
+    "name": "Signale und Systeme 1",
+    "url": "allModules/11176_M_SigSys1.json",
+    "ects": 3,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [
+      "RegT2",
+      "SigSys2",
+      "WsComm1Engl",
+      "WsComm2Engl"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "SigSys2",
+    "name": "Signale und Systeme 2",
+    "url": "allModules/15753_M_SigSys2.json",
+    "ects": 3,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "SigSys1"
+    ],
+    "dependentModuleIds": [
+      "RegT3",
+      "WsComm1Engl",
+      "WsComm2Engl"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
     ]
   },
   {
@@ -4101,6 +5786,22 @@
     "categoriesForColoring": []
   },
   {
+    "id": "StatWiss",
+    "name": "Statistische & wissenschaftliche Grundlagen",
+    "url": "allModules/57332_M_StatWiss.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-UCD"
+    ]
+  },
+  {
     "id": "TecBEC",
     "name": "English Beyond Borders: Navigating Academic & Professional Success with IELTS",
     "url": "allModules/55597_M_TecBEC.json",
@@ -4112,8 +5813,142 @@
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
+    "categoriesForColoring": []
+  },
+  {
+    "id": "UCD1",
+    "name": "User-Centered Design 1 (Prototyping)",
+    "url": "allModules/43555_M_UCD1.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [
+      "UCD2",
+      "UCD3",
+      "UCD4",
+      "UCD5",
+      "UCD6"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
     "categoriesForColoring": [
-      "KomEng"
+      "DD-UCD"
+    ]
+  },
+  {
+    "id": "UCD2",
+    "name": "User-Centered Design 2 (User Research)",
+    "url": "allModules/61021_M_UCD2.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "UCD1"
+    ],
+    "dependentModuleIds": [
+      "UCD3",
+      "UCD4",
+      "UCD5",
+      "UCD6"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-UCD"
+    ]
+  },
+  {
+    "id": "UCD3",
+    "name": "User-Centered Design 3 (Entwerfen und Evaluieren)",
+    "url": "allModules/57716_M_UCD3.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [
+      "UCD1",
+      "UCD2"
+    ],
+    "dependentModuleIds": [
+      "UCD4",
+      "UCD5",
+      "UCD6"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-UCD"
+    ]
+  },
+  {
+    "id": "UCD4",
+    "name": "User-Centered Design 4 (UX im Unternehmen)",
+    "url": "allModules/43590_M_UCD4.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "UCD1",
+      "UCD2",
+      "UCD3"
+    ],
+    "dependentModuleIds": [
+      "UCD5",
+      "UCD6"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-UCD"
+    ]
+  },
+  {
+    "id": "UCD5",
+    "name": "User-Centered Design 5 (Human-Centered AI)",
+    "url": "allModules/79945_M_UCD5.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": null,
+    "recommendedModuleIds": [
+      "UCD1",
+      "UCD2",
+      "UCD3",
+      "UCD4"
+    ],
+    "dependentModuleIds": [
+      "UCD6"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-UCD"
+    ]
+  },
+  {
+    "id": "UCD6",
+    "name": "User-Centered Design 6 (Persuasive Computing)",
+    "url": "allModules/43614_M_UCD6.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "UCD1",
+      "UCD2",
+      "UCD3",
+      "UCD4",
+      "UCD5"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-UCD"
     ]
   },
   {
@@ -4129,8 +5964,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "E-et"
     ]
   },
   {
@@ -4149,8 +5983,43 @@
     "predecessorModuleId": "HCD",
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "E-et"
+    ]
+  },
+  {
+    "id": "VD1",
+    "name": "Visuelles Design 1",
+    "url": "allModules/43560_M_VD1.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [
+      "VD2"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-UCD"
+    ]
+  },
+  {
+    "id": "VD2",
+    "name": "Visuelles Design 2",
+    "url": "allModules/43568_M_VD2.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "VD1"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-UCD"
     ]
   },
   {
@@ -4165,9 +6034,7 @@
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
-    "categoriesForColoring": [
-      "gwr"
-    ]
+    "categoriesForColoring": []
   },
   {
     "id": "WE1",
@@ -4187,8 +6054,7 @@
     "predecessorModuleId": "WED1",
     "isMandatory": false,
     "categoriesForColoring": [
-      "Inf",
-      "RA"
+      "DD-WE"
     ]
   },
   {
@@ -4208,8 +6074,7 @@
     "predecessorModuleId": "WED2",
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "DD-WE"
     ]
   },
   {
@@ -4227,8 +6092,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "DD-WE"
     ]
   },
   {
@@ -4243,9 +6107,7 @@
     "successorModuleId": null,
     "predecessorModuleId": "BuPro",
     "isMandatory": false,
-    "categoriesForColoring": [
-      "gwr"
-    ]
+    "categoriesForColoring": []
   },
   {
     "id": "WIoT",
@@ -4260,8 +6122,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "E-et"
     ]
   },
   {
@@ -4279,6 +6140,46 @@
     "categoriesForColoring": []
   },
   {
+    "id": "WS_DST",
+    "name": "Wechsel- und Drehstromtechnik",
+    "url": "allModules/11122_M_WS_DST.json",
+    "ects": 3,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [
+      "ELT1",
+      "ELT2"
+    ],
+    "dependentModuleIds": [
+      "ElMag",
+      "EnSys",
+      "LeistEl"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-et",
+      "E-g"
+    ]
+  },
+  {
+    "id": "Wiss",
+    "name": "Wissenschaftliches Arbeiten",
+    "url": "allModules/55057_M_Wiss.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": null,
+    "recommendedModuleIds": [],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "DD-üK"
+    ]
+  },
+  {
     "id": "WrStat",
     "name": "Wahrscheinlichkeitsrechnung und Statistik",
     "url": "allModules/24489_M_WrStat.json",
@@ -4286,14 +6187,68 @@
     "isDeactivated": false,
     "term": "HS",
     "recommendedModuleIds": [
-      "An2I"
+      "An2I",
+      "An2aE",
+      "An2bE"
     ],
     "dependentModuleIds": [],
     "successorModuleId": null,
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "MaPh"
+      "E-et",
+      "E-m"
+    ]
+  },
+  {
+    "id": "WsComm1Engl",
+    "name": "Wireless Communications 1",
+    "url": "allModules/28183_M_WsComm1Engl.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "HS",
+    "recommendedModuleIds": [
+      "ELT3",
+      "ELT4",
+      "NaT1",
+      "NaT2",
+      "SigSys1",
+      "SigSys2"
+    ],
+    "dependentModuleIds": [
+      "WsComm2Engl"
+    ],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-a",
+      "E-et"
+    ]
+  },
+  {
+    "id": "WsComm2Engl",
+    "name": "Wireless Communications 2",
+    "url": "allModules/28187_M_WsComm2Engl.json",
+    "ects": 4,
+    "isDeactivated": false,
+    "term": "FS",
+    "recommendedModuleIds": [
+      "ELT3",
+      "ELT4",
+      "NaT1",
+      "NaT2",
+      "SigSys1",
+      "SigSys2",
+      "WsComm1Engl"
+    ],
+    "dependentModuleIds": [],
+    "successorModuleId": null,
+    "predecessorModuleId": null,
+    "isMandatory": false,
+    "categoriesForColoring": [
+      "E-a",
+      "E-et"
     ]
   },
   {
@@ -4309,8 +6264,7 @@
     "predecessorModuleId": "WIoT",
     "isMandatory": false,
     "categoriesForColoring": [
-      "Auf",
-      "Inf"
+      "E-et"
     ]
   },
   {
@@ -4326,7 +6280,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -4342,7 +6296,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -4358,7 +6312,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -4374,7 +6328,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -4390,7 +6344,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -4406,7 +6360,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   },
   {
@@ -4422,7 +6376,7 @@
     "predecessorModuleId": null,
     "isMandatory": false,
     "categoriesForColoring": [
-      "GWRIKTS"
+      "IKTS"
     ]
   }
 ]
