@@ -66,7 +66,7 @@ def create_module(content):
         'categories': set(),
         'ects': 0,
         'isDeactivated': False,
-        'term': '',
+        'term': None,
         'recommendedModuleIds': set(),
         'dependentModuleIds': set(),
         'successorModuleId': None,
